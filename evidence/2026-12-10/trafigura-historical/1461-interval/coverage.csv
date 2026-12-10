@@ -1,0 +1,23 @@
+period_class,start,end,status,note,source
+Calendar quarter,2022-04-01,2022-06-30,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2022-07-01,2022-09-30,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2022-10-01,2022-12-31,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2023-01-01,2023-03-31,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2023-04-01,2023-06-30,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2023-07-01,2023-09-30,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2023-10-01,2023-12-31,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2024-01-01,2024-03-31,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2024-04-01,2024-06-30,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2024-07-01,2024-09-30,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2024-10-01,2024-12-31,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2025-01-01,2025-03-31,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2025-04-01,2025-06-30,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2025-07-01,2025-09-30,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2025-10-01,2025-12-31,QUALITATIVE_ONLY_NUMERIC_MISSING,Second-strongest fiscal first quarter; no standalone net profit figure,https://www.trafigura.com/media/hbkhwzqe/2026_trafigura_half_year_report.pdf#page=3
+Calendar quarter,2026-01-01,2026-03-31,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2026-04-01,2026-06-30,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Calendar quarter,2026-07-01,2026-09-30,GROUP_NET_PROFIT_NOT_FOUND,No complete group quarterly standalone or nine-month bridge found in disclosures checked,https://www.trafigura.com/finance/financial-reports/
+Monthly,2022-04-01,2026-09-30,GROUP_SERIES_NOT_FOUND,No numeric Group profit series on this frequency available in sources checked; no interpolation allowed,https://www.trafigura.com/finance/financial-reports/
+Weekly,2022-04-01,2026-09-30,GROUP_SERIES_NOT_FOUND,No numeric Group profit series on this frequency available in sources checked; no interpolation allowed,https://www.trafigura.com/finance/financial-reports/
+Daily,2022-04-01,2026-09-30,GROUP_SERIES_NOT_FOUND,No numeric Group profit series on this frequency available in sources checked; no interpolation allowed,https://www.trafigura.com/finance/financial-reports/
+Off-cycle rolling six-month,2022-04-01,2026-09-30,GROUP_SERIES_NOT_FOUND,No numeric Group profit series on this frequency available in sources checked; no interpolation allowed,https://www.trafigura.com/finance/financial-reports/
