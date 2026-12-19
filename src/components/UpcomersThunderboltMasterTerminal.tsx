@@ -133,7 +133,6 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
   const [strictExecutionFilterEnabled, setStrictExecutionFilterEnabled] = useState<boolean>(true);
   const [selectedRatio, setSelectedRatio] = useState<'1:1' | '1:2' | '1:3' | '1:4' | '1:5' | '1:10'>('1:10');
   const [tradeDirection, setTradeDirection] = useState<'LONG' | 'SHORT'>('LONG');
-  const [orderExecutedNotice, setOrderExecutedNotice] = useState<string | null>(null);
 
   // Account State Metrics
   const [balance, setBalance] = useState<number>(10000.00);
@@ -224,20 +223,6 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
     };
   }, [balance, riskPercentage, selectedAsset, livePrice, tradeDirection, selectedRatio]);
 
-  // Order Placement to Upcomers Terminal
-  const handleExecuteUpcomersOrder = () => {
-    // Upcomers Funded Account #720656: Execute immediately for 1:1, 1:2, 1:3, 1:5, 1:10 ratios with $50 max risk cap
-    setOrderExecutedNotice(
-      `ORDER DISPATCHED (#720656): ${tradeDirection} ${quantMetrics.positionQuantity} ${selectedAsset.symbol} @ $${livePrice}. SL: $${quantMetrics.slPrice} | TP: $${quantMetrics.targetPrice} (${selectedRatio} Target = +$${quantMetrics.expectedProfitUSD}). Max Risk: $${Math.min(quantMetrics.riskDollar, 50).toFixed(2)}. Syncing to Upcomers Terminal...`
-    );
-
-    setTimeout(() => {
-      setOrderExecutedNotice(
-        `SUCCESS (#720656): Trade filled on Upcomers / Hyperliquid liquidity pool for ${selectedAsset.symbol}. Stop-Loss registered at $${quantMetrics.slPrice}. Max Risk strictly locked to $${Math.min(quantMetrics.riskDollar, 50).toFixed(2)} (Limit: $50).`
-      );
-    }, 1200);
-  };
-
   return (
     <div className="min-h-screen bg-[#05080E] text-zinc-100 font-sans selection:bg-emerald-500 selection:text-black">
       
@@ -285,14 +270,14 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
 
           {/* Center Accounts Selector */}
           <div className="flex items-center gap-2 bg-[#0E1424] border border-zinc-800 rounded-xl px-3 py-1.5 text-xs">
-            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-            <span className="text-zinc-400">Trading open</span>
+            <span className="w-2 h-2 rounded-full bg-amber-400" />
+            <span className="text-zinc-400">NOT CONNECTED</span>
             <span className="text-zinc-600">•</span>
             <span className="font-bold text-white">$10,000 · Thunderbolt</span>
             <span className="text-zinc-600">•</span>
             <span className="text-zinc-400">Perpetuals</span>
             <span className="text-zinc-600">•</span>
-            <span className="text-emerald-400 font-semibold">Ongoing</span>
+            <span className="text-emerald-400 font-semibold">Account status not verified</span>
             <button 
               onClick={() => window.location.reload()} 
               title="Refresh platform" 
@@ -975,7 +960,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
                 <div className="text-[10px] text-zinc-500 uppercase font-bold">Selected Asset</div>
                 <div className="text-lg font-black text-white mt-1">{selectedAsset.symbol}</div>
                 <div className="text-xs text-emerald-400 font-mono mt-0.5">
-                  Live: ${livePrice < 1 ? livePrice.toFixed(4) : livePrice.toLocaleString()}
+                  Preview price: ${livePrice < 1 ? livePrice.toFixed(4) : livePrice.toLocaleString()}
                 </div>
               </div>
 
@@ -1036,7 +1021,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
                         <button
                           key={ratio}
                           onClick={() => setSelectedRatio(ratio)}
-                          title={`Upcomers Funded Live Execution (${ratio}) — Max Risk $50`}
+                          title={`Preview ${ratio} risk-to-reward`}
                           className={`py-2 rounded-xl text-xs font-bold transition-all flex flex-col items-center border ${
                             isSelected
                               ? 'bg-emerald-500 border-emerald-400 text-black shadow-[0_0_15px_rgba(16,185,129,0.4)] font-black'
@@ -1045,15 +1030,14 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
                         >
                           <span>{ratio}</span>
                           <span className="text-[8px] font-semibold mt-0.5 text-emerald-900 font-bold">
-                            Execute
+                            Preview
                           </span>
                         </button>
                       );
                     })}
                   </div>
                   <div className="text-[10px] text-emerald-400 font-bold mt-1.5">
-                    Upcomers Thunderbolt Account #720656: Live Execution Enabled for 1:1, 1:2, 1:3, 1:5, 1:10 Targets ($50 Max Risk Cap).
-                  </div>
+                    Risk-to-reward previews only. Selecting a ratio does not place an order.</div>
                 </div>
               </div>
             </div>
@@ -1123,21 +1107,18 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
               </div>
             </div>
 
-            {/* ORDER DISPATCH BUTTON */}
+            {/* This preview has no verified order connector. */}
             <button
-              onClick={handleExecuteUpcomersOrder}
-              className="w-full py-3.5 bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-black font-black text-sm uppercase tracking-wider rounded-2xl flex items-center justify-center gap-2 shadow-[0_0_30px_rgba(16,185,129,0.3)] transition-all"
+              type="button"
+              disabled
+              aria-describedby="upcomers-execution-status"
+              className="w-full py-3.5 cursor-not-allowed bg-zinc-800 text-zinc-300 font-bold text-sm rounded-2xl"
             >
-              <Zap className="w-4 h-4 fill-black" />
-              Place {tradeDirection} Limit on Upcomers ({quantMetrics.positionQuantity} {selectedAsset.symbol.split('/')[0]})
+              Execution disabled
             </button>
-
-            {/* Order Feedback Alert */}
-            {orderExecutedNotice && (
-              <div className="p-3 bg-emerald-500/10 border border-emerald-500/40 rounded-xl text-xs text-emerald-300 font-mono leading-relaxed">
-                {orderExecutedNotice}
-              </div>
-            )}
+            <p id="upcomers-execution-status" role="status" className="text-sm text-amber-300">
+              <strong>NOT CONNECTED</strong> · No verified order connection. No order was submitted.
+            </p>
 
           </div>
 
@@ -1326,14 +1307,11 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
               </div>
 
               <div className="bg-zinc-950 p-3 rounded-xl border border-zinc-800 text-[11px] font-mono text-zinc-400 space-y-1.5">
-                <div>• Connected: Upcomers Markets Bridge</div>
-                <div>• Cryptographic ID: urn:xb:account:34cY6b...</div>
-                <div>• Hyperliquid L1 Orderbook: Synchronized</div>
-                <div>• 24h Execution Ledger: Stored Locally</div>
+                <div>• Order routing: NOT CONNECTED</div>
               </div>
 
               <div className="p-3 bg-zinc-950/80 rounded-xl border border-zinc-800 text-xs text-zinc-300">
-                All order submissions, stop loss locks, and exit metrics are recorded in the immutable forensic vault.
+                This terminal does not submit orders or record confirmed fills.
               </div>
             </div>
           )}
