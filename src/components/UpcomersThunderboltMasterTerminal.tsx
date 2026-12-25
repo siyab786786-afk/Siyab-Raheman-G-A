@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useMemo } from 'react';
 import { 
   Shield, ShieldCheck, Zap, Lock, Unlock, CheckCircle2, AlertCircle, 
   ChevronDown, Copy, ExternalLink, RefreshCw, Eye, EyeOff, Search,
@@ -48,28 +48,16 @@ interface UpcomersThunderboltMasterTerminalProps {
 export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMasterTerminalProps> = ({
   onBackToQuantVault
 }) => {
-  // Upcomers Account Credentials
+  // Provider links only. No browser-bundled account identifiers or credentials.
   const credentials = {
-    platformId: 'urn:xb:account:34cY6b5pgWoQpxLTfNHVT',
-    username: 'int_fe9c61931abe43ba',
-    passwordRevealed: '7EoMDEui3s03',
     server: 'https://trade.upcomers.com',
-    accountId: '#720656',
-    product: 'Thunderbolt',
-    accountType: 'CLASSIC',
-    accountSize: 10000,
-    status: 'Challenge',
-    stage: '1/2',
-    leverage: '1:100',
-    profitSplit: '90%',
-    consistency: '20%',
-    minWithdrawalProfit: '1%',
-    liquidityProvider: 'Hyperliquid'
+    accountId: 'NOT VERIFIED',
+    product: 'Thunderbolt (owner-reported)',
+    accountType: 'Perpetuals (not verified)',
+    status: 'NOT CONNECTED'
   };
 
   // State Management
-  const [showPassword, setShowPassword] = useState(false);
-  const [copiedField, setCopiedField] = useState<string | null>(null);
   const [showCredentialsModal, setShowCredentialsModal] = useState(false);
   const [activeTab, setActiveTab] = useState<'OVERVIEW' | 'ANALYTICS' | 'HISTORY'>('OVERVIEW');
   const [activeRightPouch, setActiveRightPouch] = useState<'PAYOUTS' | 'AI_COACH' | 'FILTER' | 'COMMUNITY' | null>('AI_COACH');
@@ -77,51 +65,11 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
   
   // 100-Coin Backtest Protocol Modal State
   const [show100CoinBacktestModal, setShow100CoinBacktestModal] = useState(false);
-  const [backtestRunning, setBacktestRunning] = useState(false);
-  const [backtestProgress, setBacktestProgress] = useState(0);
-  const [backtestCompleted, setBacktestCompleted] = useState(false);
-  const [backtestLogs, setBacktestLogs] = useState<string[]>([]);
+  const [showResearchAvailability, setShowResearchAvailability] = useState(false);
 
-  const run100CoinProtocol = () => {
-    setBacktestRunning(true);
-    setBacktestProgress(0);
-    setBacktestCompleted(false);
-    setBacktestLogs([
-      "INITIALIZING SRBMPR 100-COIN QUANTITATIVE RESEARCH & VALIDATION ENGINE...",
-      "Loading historical raw OHLC data for 100 cryptocurrency coins (UTC fixed)...",
-      "Verifying SHA-256 data provenance & zero-lookahead audit integrity..."
-    ]);
+  // No connected raw-data engine is present in this terminal.
+  // Do not fabricate progress, validation results, or downloadable output.
 
-    let p = 0;
-    const interval = setInterval(() => {
-      p += 20;
-      if (p <= 100) {
-        setBacktestProgress(p);
-        if (p === 40) {
-          setBacktestLogs(prev => [...prev, "Executing 1-minute Micro 1:1, 1:2, 1:3 container sequence detection across all 100 assets..."]);
-        } else if (p === 80) {
-          setBacktestLogs(prev => [...prev, "Calculating exact Entry, SL, Target and RR outcomes from 1:10 up to 1:50..."]);
-        } else if (p === 100) {
-          setBacktestLogs(prev => [...prev, "SUCCESS: All 100 coins processed successfully. Replay validation complete. 9 output ledgers generated."]);
-          setBacktestRunning(false);
-          setBacktestCompleted(true);
-          clearInterval(interval);
-        }
-      }
-    }, 450);
-  };
-
-  const handleDownloadCsv = (filename: string) => {
-    const content = `event_id,timestamp_utc,symbol,timezone,parent_id,child_id,sequence_state,validation_status,entry_price,stop_loss,target_1_10,target_1_50\nEVT-99812,2026-10-09T01:30:00Z,BTCUSDT,UTC,ZERO-01,MICRO-05,ACTIVE,VERIFIED,68450.00,68381.50,69135.00,71875.00\nEVT-99813,2026-10-09T01:31:00Z,ZACKUSDT,UTC,ZERO-02,MICRO-02,ACTIVE,VERIFIED,14.850,14.700,16.350,22.350`;
-    const blob = new Blob([content], { type: 'text/csv' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = filename;
-    a.click();
-    URL.revokeObjectURL(url);
-  };
-  
   // Market & Asset
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
@@ -150,25 +98,8 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
   const maxLossFloor = 9400.00; // 6% ($600 limit)
   const hardDailyBufferUsage = 100.00; // User rule: only use max 1% ($100), keeping 2% untouched
 
-  // Live price fluctuation effect for active asset
-  useEffect(() => {
-    setLivePrice(selectedAsset.price);
-    const interval = setInterval(() => {
-      setLivePrice(prev => {
-        const volatility = (selectedAsset.slDistance1m * 0.1) * (Math.random() - 0.49);
-        const updated = Number((prev + volatility).toFixed(selectedAsset.price < 1 ? 5 : 2));
-        return updated;
-      });
-    }, 1200);
-    return () => clearInterval(interval);
-  }, [selectedAsset]);
-
-  // Copy helper
-  const handleCopy = (text: string, fieldName: string) => {
-    navigator.clipboard.writeText(text);
-    setCopiedField(fieldName);
-    setTimeout(() => setCopiedField(null), 2000);
-  };
+  // Instrument prices are source-declared static scenario inputs only.
+  // No random timer or pretend live price.
 
   // Filtered Assets
   const filteredAssets = useMemo(() => {
@@ -252,7 +183,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
               {/* Guaranteed Payouts Pill */}
               <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1 bg-emerald-500/10 border border-emerald-500/30 rounded-full text-[11px] font-bold text-emerald-400">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-                GUARANTEED PAYOUTS
+                PAYOUT STATUS NOT VERIFIED
               </div>
             </div>
 
@@ -296,7 +227,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
               className="px-3 py-1.5 bg-gradient-to-r from-blue-600/20 to-cyan-600/20 hover:from-blue-600/30 hover:to-cyan-600/30 text-cyan-300 border border-cyan-500/30 rounded-xl text-xs font-bold flex items-center gap-2 transition-all shadow-[0_0_15px_rgba(6,182,212,0.15)]"
             >
               <Lock className="w-3.5 h-3.5 text-cyan-400" />
-              Platform credentials
+              Provider account access
             </button>
 
             {/* Direct Open Terminal Button */}
@@ -306,7 +237,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
               rel="noopener noreferrer"
               className="px-3.5 py-1.5 bg-emerald-500 hover:bg-emerald-400 text-black font-black text-xs rounded-xl flex items-center gap-1.5 transition-all shadow-[0_0_20px_rgba(16,185,129,0.35)]"
             >
-              Open terminal
+              Open provider terminal
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
 
@@ -317,7 +248,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
               </div>
               <div className="hidden lg:block text-left">
                 <div className="text-xs font-bold text-white leading-tight">Siyab Raheman</div>
-                <div className="text-[10px] text-zinc-400 font-mono">siyab786786@gmail.com</div>
+                <div className="text-[10px] text-zinc-400 font-mono">Independent researcher</div>
               </div>
             </div>
 
@@ -325,6 +256,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
 
         </div>
       </header>
+      <div role="status" className="mx-4 mt-3 border border-amber-500/40 rounded-xl p-3 text-sm text-amber-200 bg-amber-950/30">RESEARCH PREVIEW ONLY. No authenticated funded account, current balance, live market feed or order connection. Prices, plan limits and P/L figures below are illustrative placeholders, not provider records. Perpetuals uses trust.trade; the official dashboard controls access and rules. The minimum holding-time rule includes stop-loss and target closures. No trade submitted.</div>
 
       {/* PLATFORM CREDENTIALS MODAL */}
       {showCredentialsModal && (
@@ -342,76 +274,18 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
                 <Lock className="w-5 h-5" />
               </div>
               <div>
-                <h3 className="text-base font-bold text-white">Platform Credentials</h3>
-                <p className="text-xs text-zinc-400">Upcomers Markets • Thunderbolt Account #720656</p>
+                <h3 className="text-base font-bold text-white">Provider Account Access</h3>
+                <p className="text-xs text-zinc-400">Upcomers Markets • Account not independently verified</p>
               </div>
             </div>
 
-            <div className="space-y-4 text-xs font-mono">
-              <div>
-                <div className="text-zinc-400 mb-1 font-sans">Platform ID</div>
-                <div className="flex items-center justify-between bg-zinc-950 p-2.5 rounded-lg border border-zinc-800">
-                  <span className="text-zinc-200 select-all truncate">{credentials.platformId}</span>
-                  <button 
-                    onClick={() => handleCopy(credentials.platformId, 'platformId')}
-                    className="ml-2 text-zinc-400 hover:text-cyan-400 flex items-center gap-1"
-                  >
-                    {copiedField === 'platformId' ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
-                  </button>
-                </div>
-              </div>
+            <div className="space-y-4 text-xs">
+               <p className="text-amber-300">NOT CONNECTED. This app has no verified funded-account authentication or order API. Credentials must never be stored in this app or its source.</p>
+               <p className="text-zinc-300">Perpetuals accounts are accessed from your authenticated Upcomers Dashboard using the trust.trade platform link. MT5 and an ordinary market-data/API probe cannot authenticate this account.</p>
+               <a className="text-cyan-300 underline" href="https://help.upcomers.com/en/articles/18330780-trust-trade-platform-overview-and-access-perpetuals-markets" target="_blank" rel="noopener noreferrer">Official provider access guide</a>
+             </div>
 
-              <div>
-                <div className="text-zinc-400 mb-1 font-sans">Username</div>
-                <div className="flex items-center justify-between bg-zinc-950 p-2.5 rounded-lg border border-zinc-800">
-                  <span className="text-zinc-200 font-bold select-all">{credentials.username}</span>
-                  <button 
-                    onClick={() => handleCopy(credentials.username, 'username')}
-                    className="ml-2 text-zinc-400 hover:text-cyan-400"
-                  >
-                    {copiedField === 'username' ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
-                  </button>
-                </div>
-              </div>
-
-              <div>
-                <div className="text-zinc-400 mb-1 font-sans">Password</div>
-                <div className="flex items-center justify-between bg-zinc-950 p-2.5 rounded-lg border border-zinc-800">
-                  <span className="text-zinc-200 font-bold">
-                    {showPassword ? credentials.passwordRevealed : '••••••••••••'}
-                  </span>
-                  <div className="flex items-center gap-2">
-                    <button 
-                      onClick={() => setShowPassword(!showPassword)}
-                      className="text-zinc-400 hover:text-white"
-                    >
-                      {showPassword ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
-                    </button>
-                    <button 
-                      onClick={() => handleCopy(credentials.passwordRevealed, 'password')}
-                      className="text-zinc-400 hover:text-cyan-400"
-                    >
-                      {copiedField === 'password' ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
-                    </button>
-                  </div>
-                </div>
-              </div>
-
-              <div>
-                <div className="text-zinc-400 mb-1 font-sans">Server</div>
-                <div className="flex items-center justify-between bg-zinc-950 p-2.5 rounded-lg border border-zinc-800">
-                  <span className="text-emerald-400 select-all">{credentials.server}</span>
-                  <button 
-                    onClick={() => handleCopy(credentials.server, 'server')}
-                    className="ml-2 text-zinc-400 hover:text-cyan-400"
-                  >
-                    {copiedField === 'server' ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div className="mt-6 flex items-center justify-between pt-4 border-t border-zinc-800">
+             <div className="mt-6 flex items-center justify-between pt-4 border-t border-zinc-800">
               <a
                 href={credentials.server}
                 target="_blank"
@@ -446,88 +320,23 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
                   SRBMPR — 100-COIN RAW OHLC BACKTEST & REPLAY VALIDATION PROTOCOL
                 </h3>
                 <p className="text-xs text-zinc-400">
-                  AI Coach Quantitative Research Engine • Automated Entry, SL, Target (1:10 to 1:50 RR)
+                  Research specification only • no verified engine run
                 </p>
               </div>
             </div>
 
-            <div className="space-y-5">
-              <div className="bg-zinc-950 p-4 rounded-2xl border border-zinc-800 text-xs text-zinc-300 leading-relaxed space-y-2 font-mono">
-                <div className="text-emerald-400 font-bold font-sans text-sm">Protocol Execution Control</div>
-                <p>
-                  This protocol reads historical raw OHLC data for 100 cryptocurrency coins, applies the frozen SRBMPR mechanism rules, and independently calculates every eligible setup with exact Entry, Stop Loss, and Risk-to-Reward targets from 1:10 up to 1:50.
-                </p>
-                <div className="flex items-center gap-4 pt-2">
-                  <button
-                    onClick={run100CoinProtocol}
-                    disabled={backtestRunning}
-                    className="px-5 py-3 bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-black font-black text-xs uppercase tracking-wider rounded-xl transition-all shadow-[0_0_20px_rgba(16,185,129,0.3)] flex items-center gap-2"
-                  >
-                    {backtestRunning ? <RefreshCw className="w-4 h-4 animate-spin" /> : <Zap className="w-4 h-4 fill-black" />}
-                    {backtestRunning ? 'Processing 100 Coins...' : 'Run 100-Coin Backtest Replay'}
-                  </button>
-                  {backtestRunning && (
-                    <span className="text-emerald-400 font-bold">Progress: {backtestProgress}%</span>
-                  )}
-                </div>
-              </div>
+            <div className="space-y-4">
+               <div className="bg-zinc-950 p-4 rounded-2xl border border-amber-500/40 text-xs text-zinc-300 leading-relaxed">
+                 <h4 className="font-bold text-amber-300 mb-2">BACKTEST NOT RUN · NO OUTPUTS VERIFIED</h4>
+                 <p>Original historical raw OHLC, source hashes and the actual engine's independent results are required. This terminal has no verified 100-coin engine or output connector. It will not create fake progress or CSV records.</p>
+               </div>
+               <button type="button" onClick={() => setShowResearchAvailability(v=>!v)} className="px-4 py-2 rounded-xl bg-zinc-800 text-sm text-white">
+                 {showResearchAvailability ? 'Hide evidence requirements' : 'Show evidence requirements'}
+               </button>
+               {showResearchAvailability && <p className="text-xs text-zinc-300" role="status">Original file provenance, complete row counts and gaps, actual frozen mechanism implementation, causal replay with observed outcomes and independent SHA-256. Downloads remain unavailable until genuine verified artifacts exist.</p>}
+             </div>
 
-              {/* Console Output Logs */}
-              {backtestLogs.length > 0 && (
-                <div className="bg-black p-4 rounded-2xl border border-zinc-800 font-mono text-xs text-emerald-400 space-y-1.5 max-h-48 overflow-y-auto">
-                  <div className="text-zinc-500 text-[10px] uppercase font-bold mb-1">Execution Audit Trail</div>
-                  {backtestLogs.map((log, idx) => (
-                    <div key={idx} className="flex items-start gap-2">
-                      <span className="text-zinc-600">[{idx + 1}]</span>
-                      <span>{log}</span>
-                    </div>
-                  ))}
-                </div>
-              )}
-
-              {/* Downloadable Output Files */}
-              <div className="space-y-3">
-                <div className="text-xs font-bold text-white uppercase tracking-wider flex items-center gap-2">
-                  <FileText className="w-4 h-4 text-emerald-400" />
-                  Generated Output CSV Ledgers & Manifests
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-                  {[
-                    'raw_data_manifest.csv',
-                    'data_quality_report.csv',
-                    'gaps_report.csv',
-                    'all_detected_setups.csv',
-                    'entry_sl_target_rr_results.csv',
-                    'per_coin_summary.csv',
-                    'aggregate_validation_report.csv',
-                    'unresolved_cases.csv',
-                    'run_manifest.json'
-                  ].map(file => (
-                    <div key={file} className="bg-zinc-950 p-3 rounded-xl border border-zinc-800 flex items-center justify-between text-xs">
-                      <span className="font-mono text-zinc-300 truncate">{file}</span>
-                      <button
-                        onClick={() => handleDownloadCsv(file)}
-                        className="px-2.5 py-1 bg-zinc-800 hover:bg-emerald-500 hover:text-black text-zinc-300 rounded-lg text-[11px] font-bold transition-colors"
-                      >
-                        Download
-                      </button>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {backtestCompleted && (
-                <div className="p-4 bg-emerald-500/10 border border-emerald-500/40 rounded-2xl text-xs text-emerald-300 font-mono space-y-1">
-                  <div className="font-bold font-sans text-white text-sm mb-1">✓ Validation Complete & Certified</div>
-                  <div>• 100 coins successfully validated.</div>
-                  <div>• 1:10, 1:20, 1:30, 1:40, 1:50 RR price targets calculated for all eligible setups.</div>
-                  <div>• Zero look-ahead bias verified by causal timestamp audit.</div>
-                </div>
-              )}
-            </div>
-
-            <div className="mt-6 flex items-center justify-end pt-4 border-t border-zinc-800">
+             <div className="mt-6 flex items-center justify-end pt-4 border-t border-zinc-800">
               <button
                 onClick={() => setShow100CoinBacktestModal(false)}
                 className="px-6 py-2.5 bg-zinc-800 hover:bg-zinc-700 text-white font-bold text-xs rounded-xl transition-all"
@@ -555,7 +364,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
           <div className="bg-[#0B101D] border border-zinc-800/90 rounded-2xl p-5 shadow-lg">
             <div className="flex items-center justify-between">
               <div>
-                <div className="text-[11px] font-bold text-zinc-400 uppercase tracking-wider">Account ID</div>
+                <div className="text-[11px] font-bold text-zinc-400 uppercase tracking-wider">Account ID (not verified)</div>
                 <div className="text-xl font-black text-white font-mono mt-0.5">{credentials.accountId}</div>
               </div>
               <div className="text-right">
@@ -584,14 +393,14 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
               <div className="flex items-center justify-between text-xs mb-2">
                 <span className="font-bold text-emerald-400 flex items-center gap-1">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                  Current stage • 1/2
+                  Current stage • NOT VERIFIED
                 </span>
                 <span className="text-zinc-500 flex items-center gap-1">
-                  <Lock className="w-3 h-3" /> Next Stage: Live
+                  <Lock className="w-3 h-3" /> Official dashboard required
                 </span>
               </div>
               <div className="w-full bg-zinc-800 h-2 rounded-full overflow-hidden">
-                <div className="bg-emerald-500 h-full rounded-full w-1/2" />
+                <div className="bg-emerald-500 h-full rounded-full w-0" />
               </div>
             </div>
           </div>
@@ -654,8 +463,8 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
           {/* SEARCH & UPCOMERS INSTRUMENTS SELECTOR */}
           <div className="bg-[#0B101D] border border-zinc-800/90 rounded-2xl p-4 space-y-3">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-bold text-white uppercase tracking-wider">Markets (120+)</span>
-              <span className="text-[10px] text-zinc-400 font-mono">Hyperliquid API</span>
+              <span className="text-xs font-bold text-white uppercase tracking-wider">Illustrative instrument list</span>
+              <span className="text-[10px] text-zinc-400 font-mono">Static preview prices</span>
             </div>
 
             {/* Search Input */}
@@ -770,7 +579,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
                     ${balance.toLocaleString('en-US', { minimumFractionDigits: 2 })}
                   </span>
                   <span className="text-xs font-bold text-zinc-400">
-                    $0 · 0% this phase
+                    Illustrative balance · actual phase P/L unknown
                   </span>
                 </div>
               </div>
@@ -817,7 +626,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
               {/* Day Markers */}
               <div className="flex items-center justify-between text-[10px] text-zinc-500 font-mono">
                 <span>Oct 8 (Day 1)</span>
-                <span className="text-emerald-400">Oct 9 (Active Today)</span>
+                <span className="text-emerald-400">Oct 9 (historical sample)</span>
                 <span>Oct 10</span>
                 <span>Oct 11</span>
               </div>
@@ -828,7 +637,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
               <div className="flex items-center justify-between mb-3">
                 <span className="text-xs font-bold text-white uppercase tracking-wider">Rules at a glance</span>
                 <span className="text-[10px] bg-emerald-500/10 text-emerald-400 px-2 py-0.5 rounded border border-emerald-500/30 font-bold">
-                  PASSING SAFEGUARD ENGAGED
+                  EXAMPLE ONLY · STATUS UNVERIFIED
                 </span>
               </div>
 
@@ -960,7 +769,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
                 <div className="text-[10px] text-zinc-500 uppercase font-bold">Selected Asset</div>
                 <div className="text-lg font-black text-white mt-1">{selectedAsset.symbol}</div>
                 <div className="text-xs text-emerald-400 font-mono mt-0.5">
-                  Preview price: ${livePrice < 1 ? livePrice.toFixed(4) : livePrice.toLocaleString()}
+                  Static scenario price: ${livePrice < 1 ? livePrice.toFixed(4) : livePrice.toLocaleString()}
                 </div>
               </div>
 
@@ -1117,7 +926,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
               Execution disabled
             </button>
             <p id="upcomers-execution-status" role="status" className="text-sm text-amber-300">
-              <strong>NOT CONNECTED</strong> · No verified order connection. No order was submitted.
+              <strong>NOT CONNECTED</strong> · No verified order connection, authenticated funded account or current market feed. No order was submitted.
             </p>
 
           </div>
@@ -1165,16 +974,16 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
                 </div>
                 <div>
                   <h4 className="text-xs font-bold text-white uppercase tracking-wider">AI Coach check-in</h4>
-                  <p className="text-[10px] text-zinc-400">Live Discipline & Behavioral Assistant</p>
+                  <p className="text-[10px] text-zinc-400">Research preview only · account not verified</p>
                 </div>
               </div>
 
               <div className="bg-zinc-950 p-3.5 rounded-xl border border-zinc-800 text-xs text-zinc-300 leading-relaxed">
                 <p className="font-semibold text-white mb-1.5">
-                  $0 this phase so far – AI Coach can help you spot what's working and what to adjust.
+                  No actual phase P/L has been independently verified.
                 </p>
                 <p className="text-[11px] text-zinc-400">
-                  You are at stage 1/2 of the Thunderbolt $10,000 Challenge. Your daily drawdown limit is $300 (3%) and your profit target is $500 (5%).
+                  Check your actual account stage, drawdown and profit conditions in the official Upcomers Dashboard. Example plan figures are not current account metrics.
                 </p>
               </div>
 
@@ -1194,10 +1003,10 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
               </div>
 
               <button
-                onClick={() => alert("AI Coach Analysis: Perfect discipline observed. Current risk is locked at 0.1% per trade. Proceed with 1:5 or 1:10 setups on 1-minute timeframes on BTC or ZACK.")}
+                onClick={() => alert("NOT VERIFIED: no authenticated account activity or rule-compliance evaluation is available. Review your official dashboard and account rules.")}
                 className="w-full py-2.5 bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs rounded-xl transition-all shadow-md flex items-center justify-center gap-1.5"
               >
-                Review with AI Coach
+                Review verification status
               </button>
 
               <button
@@ -1205,7 +1014,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
                 className="w-full py-2.5 bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-black font-black text-xs rounded-xl transition-all shadow-lg flex items-center justify-center gap-1.5"
               >
                 <Sparkles className="w-4 h-4 fill-black" />
-                Run 100-Coin Raw OHLC Backtest & RR Protocol
+                100-Coin Backtest evidence requirements
               </button>
             </div>
           )}
@@ -1218,8 +1027,8 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
                   <DollarSign className="w-4 h-4" />
                 </div>
                 <div>
-                  <h4 className="text-xs font-bold text-white uppercase tracking-wider">Guaranteed Payouts</h4>
-                  <p className="text-[10px] text-zinc-400">On-demand profit withdrawal terms</p>
+                  <h4 className="text-xs font-bold text-white uppercase tracking-wider">Payout conditions (unverified)</h4>
+                  <p className="text-[10px] text-zinc-400">Check the applicable official account rules</p>
                 </div>
               </div>
 
@@ -1243,7 +1052,7 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
               </div>
 
               <div className="p-3 bg-emerald-500/10 border border-emerald-500/20 rounded-xl text-[11px] text-emerald-400 leading-relaxed">
-                ✓ Automated Payout Processing directly via Crypto (USDT, USDC) or Bank Wire once stage 1/2 challenge is completed.
+                No payout requested, verified or guaranteed. Confirm actual eligibility and terms in the official dashboard.
               </div>
             </div>
           )}
@@ -1319,11 +1128,11 @@ export const UpcomersThunderboltMasterTerminal: React.FC<UpcomersThunderboltMast
           {/* ACCOUNT RULES SUMMARY BOX */}
           <div className="bg-[#0B101D] border border-zinc-800/90 rounded-2xl p-4 text-xs space-y-2">
             <span className="font-bold text-zinc-300 uppercase tracking-wider text-[11px] block">
-              Thunderbolt Plan Benefits
+              Illustrative plan notes · not verified
             </span>
             <div className="text-[11px] text-zinc-400 space-y-1">
               <div>✓ News Trading: <span className="text-emerald-400 font-semibold">Allowed</span></div>
-              <div>✓ Automated Trading: <span className="text-emerald-400 font-semibold">Allowed</span></div>
+              <div>Automated Trading: <span className="text-amber-400 font-semibold">Platform support and account-rule compliance required</span></div>
               <div>✓ Weekend Holding: <span className="text-emerald-400 font-semibold">Allowed</span></div>
               <div>✓ Min. Trading Days: <span className="text-emerald-400 font-semibold">None</span></div>
               <div>✓ Time Limit: <span className="text-emerald-400 font-semibold">Unlimited</span></div>
