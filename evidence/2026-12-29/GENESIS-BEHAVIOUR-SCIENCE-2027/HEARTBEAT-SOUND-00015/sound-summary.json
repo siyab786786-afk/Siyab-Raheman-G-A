@@ -1,0 +1,89 @@
+{
+  "source": "https://physionet.org/files/challenge-2016/1.0.0/training-a/a0002.wav",
+  "source_sha256": "b669be688b1eccffcfb7358ed2c55d47feb59f7b2c8cd3135d545e05ecbb16ab",
+  "sampling_rate_hz": 2000,
+  "sample_count": 41657,
+  "duration_seconds": 20.8285,
+  "sample_interval_ms": 0.5,
+  "full_capture_peak_abs_pcm": 3735,
+  "full_capture_rms_pcm": 434.0574207589679,
+  "window_stats": {
+    "0.5": {
+      "windows": 41657,
+      "sample_count": 41657,
+      "last_hash": "f3471918543b7a3e18d1deb19ef9b60ba5bace1e0561cc22a4a82f6f32c2c81e"
+    },
+    "1": {
+      "windows": 20829,
+      "sample_count": 41657,
+      "last_hash": "3febd1ef2777fc94885b602604b0a2b1895337a7bb7601d59ad6962a9b3d9cb4"
+    },
+    "10": {
+      "windows": 2083,
+      "sample_count": 41657,
+      "last_hash": "1bcd8b9c0283299060981fc222388f1f1e30b4a7d4d9dc9d4631a1a3888f4fae"
+    },
+    "100": {
+      "windows": 209,
+      "sample_count": 41657,
+      "last_hash": "5cc64ef272b5d391063748fb11947d99a21f898211cc925d313a74085f897149"
+    },
+    "1000": {
+      "windows": 21,
+      "sample_count": 41657,
+      "last_hash": "c64a58b80b8393fda385c1a84baa062d5b1bc4ff5cbc28ad99512214ff2ec7c5"
+    },
+    "5000": {
+      "windows": 5,
+      "sample_count": 41657,
+      "last_hash": "307605e149ea9bb166a9d8c64569fe28c5af57be684eaa6a27142f139c0f99d2"
+    },
+    "10000": {
+      "windows": 3,
+      "sample_count": 41657,
+      "last_hash": "84c22b3bb89866262bd80584079bc25b25e93518d49cdc54433bac0ea967ce69"
+    }
+  },
+  "total_blocks": 64807,
+  "first_1ms": {
+    "block_id": "SRBMPR-HUM-PCG-A0002-00002-000001",
+    "source_sha256": "b669be688b1eccffcfb7358ed2c55d47feb59f7b2c8cd3135d545e05ecbb16ab",
+    "width_samples": 2,
+    "window_ms": 1,
+    "start_sample": 0,
+    "end_exclusive_sample": 2,
+    "start_ms": 0.0,
+    "end_exclusive_ms": 1.0,
+    "n": 2,
+    "open_pcm": 297,
+    "high_pcm": 728,
+    "low_pcm": 297,
+    "close_pcm": 728,
+    "peak_abs_pcm": 728,
+    "sum_squared_pcm": 618193,
+    "rms_pcm": 555.964477282,
+    "previous_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "block_sha256": "4f7ac0e4b5bdd3e59a4a5f4347c3f5245ba31fa7eb5a870ed62ac298bf174213"
+  },
+  "first_1s": {
+    "block_id": "SRBMPR-HUM-PCG-A0002-02000-000001",
+    "source_sha256": "b669be688b1eccffcfb7358ed2c55d47feb59f7b2c8cd3135d545e05ecbb16ab",
+    "width_samples": 2000,
+    "window_ms": 1000,
+    "start_sample": 0,
+    "end_exclusive_sample": 2000,
+    "start_ms": 0.0,
+    "end_exclusive_ms": 1000.0,
+    "n": 2000,
+    "open_pcm": 297,
+    "high_pcm": 3170,
+    "low_pcm": -2196,
+    "close_pcm": -196,
+    "peak_abs_pcm": 3170,
+    "sum_squared_pcm": 497240338,
+    "rms_pcm": 498.618259794,
+    "previous_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "block_sha256": "289a8778602bada8f82bbfa633df39cd2f05a052046225552300348564b5a45c"
+  },
+  "limits": "Sound pressure uncalibrated. PCM digital amplitude; no clinical diagnosis, no claim of fetal or first heartbeat. 0.5ms source resolution only. No independently annotated beats used."
+}
