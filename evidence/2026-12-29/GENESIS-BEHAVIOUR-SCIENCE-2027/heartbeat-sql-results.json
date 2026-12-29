@@ -1,0 +1,197 @@
+{
+  "all_records": [
+    {
+      "record": "r01",
+      "beat_count": 644,
+      "interval_count": 643,
+      "first_ms": 183,
+      "last_ms": 299919,
+      "shortest_interval_ms": 400,
+      "longest_interval_ms": 769,
+      "mean_interval_ms": 466.152
+    },
+    {
+      "record": "r04",
+      "beat_count": 632,
+      "interval_count": 631,
+      "first_ms": 150,
+      "last_ms": 299901,
+      "shortest_interval_ms": 408,
+      "longest_interval_ms": 588,
+      "mean_interval_ms": 475.041
+    },
+    {
+      "record": "r07",
+      "beat_count": 627,
+      "interval_count": 626,
+      "first_ms": 200,
+      "last_ms": 299697,
+      "shortest_interval_ms": 462,
+      "longest_interval_ms": 524,
+      "mean_interval_ms": 478.43
+    },
+    {
+      "record": "r08",
+      "beat_count": 651,
+      "interval_count": 650,
+      "first_ms": 206,
+      "last_ms": 299933,
+      "shortest_interval_ms": 397,
+      "longest_interval_ms": 805,
+      "mean_interval_ms": 461.118
+    },
+    {
+      "record": "r10",
+      "beat_count": 637,
+      "interval_count": 636,
+      "first_ms": 91,
+      "last_ms": 299988,
+      "shortest_interval_ms": 41,
+      "longest_interval_ms": 4905,
+      "mean_interval_ms": 471.536
+    }
+  ],
+  "per_minute": [
+    {
+      "record": "r01",
+      "elapsed_minute": 0,
+      "beat_count": 129
+    },
+    {
+      "record": "r01",
+      "elapsed_minute": 1,
+      "beat_count": 127
+    },
+    {
+      "record": "r01",
+      "elapsed_minute": 2,
+      "beat_count": 129
+    },
+    {
+      "record": "r01",
+      "elapsed_minute": 3,
+      "beat_count": 133
+    },
+    {
+      "record": "r01",
+      "elapsed_minute": 4,
+      "beat_count": 126
+    },
+    {
+      "record": "r04",
+      "elapsed_minute": 0,
+      "beat_count": 125
+    },
+    {
+      "record": "r04",
+      "elapsed_minute": 1,
+      "beat_count": 119
+    },
+    {
+      "record": "r04",
+      "elapsed_minute": 2,
+      "beat_count": 131
+    },
+    {
+      "record": "r04",
+      "elapsed_minute": 3,
+      "beat_count": 131
+    },
+    {
+      "record": "r04",
+      "elapsed_minute": 4,
+      "beat_count": 126
+    },
+    {
+      "record": "r07",
+      "elapsed_minute": 0,
+      "beat_count": 127
+    },
+    {
+      "record": "r07",
+      "elapsed_minute": 1,
+      "beat_count": 126
+    },
+    {
+      "record": "r07",
+      "elapsed_minute": 2,
+      "beat_count": 126
+    },
+    {
+      "record": "r07",
+      "elapsed_minute": 3,
+      "beat_count": 125
+    },
+    {
+      "record": "r07",
+      "elapsed_minute": 4,
+      "beat_count": 123
+    },
+    {
+      "record": "r08",
+      "elapsed_minute": 0,
+      "beat_count": 132
+    },
+    {
+      "record": "r08",
+      "elapsed_minute": 1,
+      "beat_count": 128
+    },
+    {
+      "record": "r08",
+      "elapsed_minute": 2,
+      "beat_count": 134
+    },
+    {
+      "record": "r08",
+      "elapsed_minute": 3,
+      "beat_count": 129
+    },
+    {
+      "record": "r08",
+      "elapsed_minute": 4,
+      "beat_count": 128
+    },
+    {
+      "record": "r10",
+      "elapsed_minute": 0,
+      "beat_count": 128
+    },
+    {
+      "record": "r10",
+      "elapsed_minute": 1,
+      "beat_count": 131
+    },
+    {
+      "record": "r10",
+      "elapsed_minute": 2,
+      "beat_count": 123
+    },
+    {
+      "record": "r10",
+      "elapsed_minute": 3,
+      "beat_count": 117
+    },
+    {
+      "record": "r10",
+      "elapsed_minute": 4,
+      "beat_count": 138
+    }
+  ],
+  "interval_reconciliation": [
+    {
+      "total_markers": 3191,
+      "recorded_intervals": 3186,
+      "interval_mismatches": 0,
+      "flagged_source_intervals": 5
+    }
+  ],
+  "sha256_verified_blocks": 3191,
+  "chain_last_hash": {
+    "r01": "471e03d010aed5ac4578e5001517c995332c49071f43ee7d2e6b62f13f698991",
+    "r04": "692bfe47643636a279f71b4ca4e238e7fa76c04106f13b8bdb3176be298c5e8f",
+    "r07": "66a76975a4f693cc9d441c2e5a5d4a5451dc0c61a1afdaef0320ebbd3c826e30",
+    "r08": "961eea6b6b4a6a00e1a6e7a71f516ed2a2ea5d4ec4336e6ab0637dae2c3c8db0",
+    "r10": "0e86fc49f9978d3ad861ca9eb586bf436534d66992188b299b3fee6514d86b48"
+  }
+}

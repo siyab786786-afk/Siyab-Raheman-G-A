@@ -1,0 +1,12 @@
+{
+  "canonicalization": "JSON, sorted keys, compact UTF-8, numeric event_id and elapsed_ms, string record/source_annotation_sha256/previous_sha256; first previous_sha256 = 64 zero characters. SHA-256 over canonical bytes.",
+  "records": 3191,
+  "chains": {
+    "r01": "471e03d010aed5ac4578e5001517c995332c49071f43ee7d2e6b62f13f698991",
+    "r04": "692bfe47643636a279f71b4ca4e238e7fa76c04106f13b8bdb3176be298c5e8f",
+    "r07": "66a76975a4f693cc9d441c2e5a5d4a5451dc0c61a1afdaef0320ebbd3c826e30",
+    "r08": "961eea6b6b4a6a00e1a6e7a71f516ed2a2ea5d4ec4336e6ab0637dae2c3c8db0",
+    "r10": "0e86fc49f9978d3ad861ca9eb586bf436534d66992188b299b3fee6514d86b48"
+  },
+  "scope": "Cryptographic commitment to existing source annotations; created 2026-12-29. Not a blockchain transaction or evidence of biological onset."
+}

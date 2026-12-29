@@ -1,0 +1,59 @@
+{
+  "trades": {
+    "url": "https://data.binance.vision/data/spot/daily/trades/BTCUSDT/BTCUSDT-trades-2017-08-17.zip",
+    "sha256": "a23fe0dae54b7143d5cffb42184e1a05afe7124aaca641cd438297ce83c9f9ec",
+    "archive_rows": 3427,
+    "checksum_matches": true,
+    "first_rows": [
+      [
+        "0",
+        "4261.48000000",
+        "0.10000000",
+        "426.14800000",
+        "1502942428322",
+        "True",
+        "True"
+      ],
+      [
+        "1",
+        "4261.48000000",
+        "1.60000000",
+        "6818.36800000",
+        "1502942432285",
+        "True",
+        "True"
+      ],
+      [
+        "2",
+        "4261.48000000",
+        "0.07518300",
+        "320.39085084",
+        "1502942432322",
+        "False",
+        "True"
+      ]
+    ]
+  },
+  "klines": {
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2017-08-17.zip",
+    "sha256": "dfbd63c4c81861f1ad34735e8b541f4480a4f9808c60bda64c528069fba9374b",
+    "archive_rows": 1200,
+    "checksum_matches": true,
+    "first_rows": [
+      [
+        "1502942400000",
+        "4261.48000000",
+        "4261.48000000",
+        "4261.48000000",
+        "4261.48000000",
+        "1.77518300",
+        "1502942459999",
+        "7564.90685084",
+        "3",
+        "0.07518300",
+        "320.39085084",
+        "0"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+event_id,event_name,time_reference,observed_measurement,earliest_exact_biological_time,status,primary_source
+HUM-001,Fertilization,laboratory observation or inferred natural conception,sperm-oocyte fusion in laboratory,,exact in-vivo time not established,https://pubmed.ncbi.nlm.nih.gov/42468532/
+HUM-002,Heart primordium,approximate post-fertilization age,Carnegie stage 9 approximately 20 days,,staging estimate not exact individual event,https://publicationsonline.carnegiescience.edu/publications_online/developmental_stages.pdf#page=12
+HUM-003,Optic groove,approximate post-fertilization age,Carnegie stage 10 approximately 22 days,,staging estimate not exact individual event,https://publicationsonline.carnegiescience.edu/publications_online/developmental_stages.pdf#page=12
+HUM-004,Optic vesicle and liver primordium,approximate post-fertilization age,Carnegie stage 11 approximately 24 days,,staging estimate not exact individual event,https://publicationsonline.carnegiescience.edu/publications_online/developmental_stages.pdf#page=12
+HUM-005,Upper limb buds,approximate post-fertilization age,Carnegie stage 12 approximately 26 days,,staging estimate not exact individual event,https://publicationsonline.carnegiescience.edu/publications_online/developmental_stages.pdf#page=12
+HUM-006,Lower limb buds,approximate post-fertilization age,Carnegie stage 13 approximately 28 days,,staging estimate not exact individual event,https://publicationsonline.carnegiescience.edu/publications_online/developmental_stages.pdf#page=12
+HUM-007,Earliest ultrasound cardiac activity,days from last menstrual period,426 examinations studied cardiac activity seen around day 34 onward,,first detectable signal not biological first heartbeat,https://pubmed.ncbi.nlm.nih.gov/7714168/
+HUM-008,Individual fetal heartbeat,elapsed recording time,3191 published reference markers in five independent 5-minute labour recordings,,actual 1 ms sampling reference for observed window only,https://physionet.org/content/adfecgdb/1.0.0/
+HUM-009,Acute heart attack intervention,time since symptoms,adjusted relative mortality risk 1.075 per additional 30 minutes,,measured population association not universal surgery time,https://pubmed.ncbi.nlm.nih.gov/15007008/
+HUM-010,Cardiac surgery,time of day and clinical indication,7883 operations compared morning vs afternoon,,no universal optimal surgery time established,https://pubmed.ncbi.nlm.nih.gov/34363420/
+HUM-011,Liver cancer recurrence,time after resection,443 of 1004 recurred,,time of first malignant cell not observed,https://pubmed.ncbi.nlm.nih.gov/32128681/
+HUM-012,Spinal surgery,time since symptoms,283 randomized sciatica participants,,no universal operation time established,https://pubmed.ncbi.nlm.nih.gov/17538084/
+HUM-013,Menarche,family and individual age,genetic analysis approximately 800000 women,,individual timing variable,https://pubmed.ncbi.nlm.nih.gov/38951643/

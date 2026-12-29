@@ -1,0 +1,15 @@
+record,resource,url,access_or_status
+2018 AML,Paper,https://www.nature.com/articles/s41586-018-0317-6,public article
+2018 AML,Model code,https://github.com/gerstung-lab/preAML,public code; not rerun
+2018 AML,Validation sequencing,https://www.ega-archive.org/datasets/EGAD00001003703,controlled access; not downloaded
+2024 cells,Paper,https://www.nature.com/articles/s42003-024-07094-5,public article
+2024 cells,AIDA counts,https://cellxgene.cziscience.com/collections/ced320a1-29f3-47c1-a735-513c7084d508,public collection; no molecular model rerun
+2024 cells,Supplementary data,https://zenodo.org/records/10405106,public record
+2026 atlas,Paper,https://www.nature.com/articles/s41586-026-10326-9,public article
+2026 atlas,Data,https://zenodo.org/communities/hdma,public data landing page
+2026 atlas,Code,https://github.com/GreenleafLab/HDMA,public code
+2020 vision,Paper,https://www.nature.com/articles/s41586-020-2975-4,mouse experiments
+2020 vision,BioProject,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA655981,original sequence data access
+2023 aging,Paper,https://pubmed.ncbi.nlm.nih.gov/36638792/,mouse experiments
+2023 aging,Correction,https://pubmed.ncbi.nlm.nih.gov/38428398/,2024 correction
+Disc analogy,Interview,https://www.hubermanlab.com/episode/dr-david-sinclair-the-biology-of-slowing-and-reversing-aging,verified analogous public discussion; exact recalled LinkedIn post unconfirmed
