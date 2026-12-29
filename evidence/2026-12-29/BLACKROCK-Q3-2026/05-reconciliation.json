@@ -1,0 +1,59 @@
+{
+  "issuer": "BlackRock, Inc.",
+  "CIK": "0002012383",
+  "form": "13F-HR",
+  "accession": "0002012383-26-003985",
+  "report_period": "2026-09-30",
+  "filing_date": "2026-11-13",
+  "SEC_acceptance_as_displayed": "2026-11-13 15:52:08",
+  "filing_index": "https://www.sec.gov/Archives/edgar/data/2012383/0002012383-26-003985-index.htm",
+  "raw_zip_URL": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/0002012383-26-003985.zip",
+  "source_table_URL": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/form13fInfoTable.xml",
+  "raw_zip_bytes": 2371955,
+  "raw_zip_sha256": "43d6f2a6759b5d0502d164e1beeee41d568e30c2bf99733e75d5447db5b100ae",
+  "raw_members": [
+    {
+      "file": "0002012383-26-003985-index.htm",
+      "bytes": 2969,
+      "sha256": "5d2ddd0a1c5aa4cc9a7071342e03f6d49e9a0a46188f116a448c345f3fef1b23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/0002012383-26-003985-index.htm"
+    },
+    {
+      "file": "0002012383-26-003985-index.json",
+      "bytes": 1689,
+      "sha256": "f8c080ff4711763e76fa581d5697986e8c978c6108715168fecd52f3795c3e10",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/0002012383-26-003985-index.json"
+    },
+    {
+      "file": "0002012383-26-003985.txt",
+      "bytes": 24321709,
+      "sha256": "64d6d86123feabf71a50649d2cb5c508738827aa250c0438793b700688a9b290",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/0002012383-26-003985.txt"
+    },
+    {
+      "file": "form13fInfoTable.xml",
+      "bytes": 24306060,
+      "sha256": "ddb3fbb0f48c33f78bcf5d9b7f9c17ebae45aa29ac72e8dd6e1041e3cc15aa58",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/form13fInfoTable.xml"
+    },
+    {
+      "file": "primary_doc.xml",
+      "bytes": 14164,
+      "sha256": "d488785e8f521b273ac85908f7a4db19d3792040f09dfff73afb4d140bbb1318",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/primary_doc.xml"
+    }
+  ],
+  "cover_rows": 50911,
+  "parsed_rows": 50911,
+  "cover_total_USD": 6791591104981,
+  "sum_parsed_values_USD": 6791591104981,
+  "difference_USD": 0,
+  "group_count": 5805,
+  "mixed_unit_groups": 0,
+  "top10_total_USD": 2078808810533,
+  "top10_share_percent": "30.60856843",
+  "SRBMPR_chart_matches": 10,
+  "external_chart_visible_matches": 8,
+  "external_chart_visible_count": 8,
+  "scope": "Reported quarter-end holdings only. Grouped by issuer, security class, CUSIP, and option designation. Not AUM, transactions, trade price, or performance."
+}
