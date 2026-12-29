@@ -1,0 +1,118 @@
+{
+  "source": "https://physionet.org/content/adfecgdb/1.0.0/",
+  "license": "ODC Attribution 1.0",
+  "recordings": {
+    "r01": {
+      "beats": 644,
+      "interval_count": 643,
+      "first_ms": 183,
+      "last_ms": 299919,
+      "rr_min_ms": 400,
+      "rr_max_ms": 769,
+      "rr_median_ms": 470.0,
+      "rr_mean_ms": 466.15241057542767,
+      "sha256": "03cc6b7623abdf2eadaf19f561ed8a0cbac4ec97f9ace7ffa7125973fc1f715c"
+    },
+    "r04": {
+      "beats": 632,
+      "interval_count": 631,
+      "first_ms": 150,
+      "last_ms": 299901,
+      "rr_min_ms": 408,
+      "rr_max_ms": 588,
+      "rr_median_ms": 478.0,
+      "rr_mean_ms": 475.04120443740095,
+      "sha256": "30209edc4fc13042a4afde3c849e81e13d7676b375b3931e3297181dc6e8021d"
+    },
+    "r07": {
+      "beats": 627,
+      "interval_count": 626,
+      "first_ms": 200,
+      "last_ms": 299697,
+      "rr_min_ms": 462,
+      "rr_max_ms": 524,
+      "rr_median_ms": 476.0,
+      "rr_mean_ms": 478.4297124600639,
+      "sha256": "e1ec15d814148183a5ad41503763b8ffa270c0096e82a2371beb7166f4163ca3"
+    },
+    "r08": {
+      "beats": 651,
+      "interval_count": 650,
+      "first_ms": 206,
+      "last_ms": 299933,
+      "rr_min_ms": 397,
+      "rr_max_ms": 805,
+      "rr_median_ms": 464.0,
+      "rr_mean_ms": 461.11846153846153,
+      "sha256": "08a3a98afeda612d0e5b9c855b0731d31bd013660d2723b9ce56543b9426b83f"
+    },
+    "r10": {
+      "beats": 637,
+      "interval_count": 636,
+      "first_ms": 91,
+      "last_ms": 299988,
+      "rr_min_ms": 41,
+      "rr_max_ms": 4905,
+      "rr_median_ms": 456.0,
+      "rr_mean_ms": 471.5361635220126,
+      "sha256": "2720c10a73072c80ade7d953cb0362723d66627ed944997e75b67293f0aa97b9"
+    }
+  },
+  "total_beats": 3191,
+  "total_intervals": 3186,
+  "r01_edf_annotation_total": 644,
+  "r01_edf_annotation_exact_matches": 636,
+  "r01_edf_annotation_differences": [
+    {
+      "serial": 70,
+      "qrs_ms": 32174,
+      "edf_ms": 32175,
+      "difference_ms": 1
+    },
+    {
+      "serial": 141,
+      "qrs_ms": 65328,
+      "edf_ms": 65329,
+      "difference_ms": 1
+    },
+    {
+      "serial": 274,
+      "qrs_ms": 128330,
+      "edf_ms": 128331,
+      "difference_ms": 1
+    },
+    {
+      "serial": 276,
+      "qrs_ms": 129264,
+      "edf_ms": 129265,
+      "difference_ms": 1
+    },
+    {
+      "serial": 278,
+      "qrs_ms": 130187,
+      "edf_ms": 130188,
+      "difference_ms": 1
+    },
+    {
+      "serial": 553,
+      "qrs_ms": 256245,
+      "edf_ms": 256246,
+      "difference_ms": 1
+    },
+    {
+      "serial": 557,
+      "qrs_ms": 258154,
+      "edf_ms": 258155,
+      "difference_ms": 1
+    },
+    {
+      "serial": 560,
+      "qrs_ms": 259589,
+      "edf_ms": 259590,
+      "difference_ms": 1
+    }
+  ],
+  "r01_edf_sha256": "7549bbd378ea23851c20c0b7924f0a1f9fd909a3a3683c2334144a4c156dcb62",
+  "sample_rate_hz": 1000,
+  "scope": "5 recordings, each 5 minutes, 38-41 weeks in labor, not continuous pregnancy or first biological heartbeat"
+}

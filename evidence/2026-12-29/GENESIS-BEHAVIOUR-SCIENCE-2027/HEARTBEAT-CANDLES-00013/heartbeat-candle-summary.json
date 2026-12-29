@@ -1,0 +1,136 @@
+{
+  "source": "PhysioNet adfecgdb v1.0.0, DOI 10.13026/C2RP4B; 5 independent 300-second records at 1000 Hz",
+  "units": "OHLC are RR intervals in ms, BPM=60000/RR. A beat is assigned by its recorded R-wave marker; interval refers to this and prior R-wave. Empty windows have null values, not zero. 1ms only occupied windows stored; larger frames all windows are stored including those empty.",
+  "hash": "SHA-256 over compact sorted JSON {candle: row excluding candle_sha256,source_annotation_sha256: original annotation file SHA}; per-record per-window chain, previous SHA zero for first row.",
+  "stats": {
+    "1ms": {
+      "occupied_windows": 3191,
+      "possible_windows": 1500000,
+      "empty_windows": 1496809,
+      "windows_with_no_RR": 5,
+      "beat_count": 3191,
+      "rr_count": 3186,
+      "python_sql_exact_rows": 3191,
+      "chain_last_sha256": {
+        "r01": "653726459d0ff72438a5eb25ee5b63243fa7127b86f5cc71901791dd2fe232dd",
+        "r04": "ca974c3bc14df224ce1d5c5dfa51183a8d9807e5ee1e0abc96dd44f4c2009184",
+        "r07": "f51aaec5e3da14b0e3ad6129be8ad83f3f539c1125e357a209c7762be10a4834",
+        "r08": "0a885addea576677ac77df36de6857a9f0a9e0981b10a905ce51e104bcdf2957",
+        "r10": "2747a5287c2e88c038a0bf23afd0b567a17128b9ddab253f4c466fa0a6a81fc4"
+      }
+    },
+    "1s": {
+      "occupied_windows": 1493,
+      "possible_windows": 1500,
+      "empty_windows": 7,
+      "windows_with_no_RR": 0,
+      "beat_count": 3191,
+      "rr_count": 3186,
+      "python_sql_exact_rows": 1493,
+      "chain_last_sha256": {
+        "r01": "a08c220469555fc4d0a7dd6dc2c7d8b9b037d0931e1e67994edfcb47cf6419d8",
+        "r04": "10f4bebd49f1844bfdc4ae3d13b94adcb61abf9d142955411cd4a35cb1df7365",
+        "r07": "352ff6a47b2e3ee003dccb83918b4bbee1d780edb492f79ff5503d18510ef1d9",
+        "r08": "44c3b9b9cde0c8a95ddb09a6db6ceed24075fcd493ece73af0c1b74a649e944f",
+        "r10": "223276a763153941ac6053853280b8ad760d8a691dd1240b696ddd3b4ee1f92d"
+      }
+    },
+    "5s": {
+      "occupied_windows": 300,
+      "possible_windows": 300,
+      "empty_windows": 0,
+      "windows_with_no_RR": 0,
+      "beat_count": 3191,
+      "rr_count": 3186,
+      "python_sql_exact_rows": 300,
+      "chain_last_sha256": {
+        "r01": "b3d5d56b9ffb8764bfaba0c34474066705c4a394b804fe0519db7eb32f0dbfe4",
+        "r04": "324208070042b7ab37918a2f043f101be03390cfe1814e93608783779855c255",
+        "r07": "2e2f301f96bbf95764f4eb617edfa63e81488c2340ed8cec11614ffaf1151c14",
+        "r08": "b870a68643dbb5d0752056ca1900580c0b603ca494111df274f9df89da670f31",
+        "r10": "7631d91c7e8a764c31515147227618fad693f53e900dd4cc9e25e18feb3cd1df"
+      }
+    },
+    "10s": {
+      "occupied_windows": 150,
+      "possible_windows": 150,
+      "empty_windows": 0,
+      "windows_with_no_RR": 0,
+      "beat_count": 3191,
+      "rr_count": 3186,
+      "python_sql_exact_rows": 150,
+      "chain_last_sha256": {
+        "r01": "bdf37fadad3970df86ce7e6331c55aa5197a3f832ba0f272365c14b022c5b1ec",
+        "r04": "eab31a477d039b6024409cebe08246524e442d31a73e872d5c5eb7c97c569cde",
+        "r07": "9202fc8af87e374d8cf0d9bba998d65edfe03f1735b1da1ff01ba15f1f4b8d9e",
+        "r08": "c9f600eae6a1cd22bed8c0ccdc02465010599532d3ad345c7a6a4e8fdd5412ae",
+        "r10": "1a4c798c446c6d74d8564e8ee957cb0b443adc95a9369ec7a6319643a0971ad3"
+      }
+    },
+    "1m": {
+      "occupied_windows": 25,
+      "possible_windows": 25,
+      "empty_windows": 0,
+      "windows_with_no_RR": 0,
+      "beat_count": 3191,
+      "rr_count": 3186,
+      "python_sql_exact_rows": 25,
+      "chain_last_sha256": {
+        "r01": "4ba6caa50e5c80e6be28d1b924fcf35e80b5d378b36ef3c2dcf356e65d571727",
+        "r04": "1994c8452368df20374d3adf8f8108be5a15c8e98e960ea756ec862c17298474",
+        "r07": "ea31593138a45896f20372411040871c6ba1a294347257685f5053219e919ffc",
+        "r08": "6a0bfc50993c41753885af1f4ff0347128bb487a05a03c1e114a4417122cbd60",
+        "r10": "e1a71ccf0fd70bf780be9331073ea871838efe44ca6469446bf1602a5e848782"
+      }
+    },
+    "2m": {
+      "occupied_windows": 15,
+      "possible_windows": 15,
+      "empty_windows": 0,
+      "windows_with_no_RR": 0,
+      "beat_count": 3191,
+      "rr_count": 3186,
+      "python_sql_exact_rows": 15,
+      "chain_last_sha256": {
+        "r01": "e60ce26fb003a3095f368599fdcfbfbee330a9146010b1648046a6aad641b420",
+        "r04": "13beeffb65d2ca02269fd4d5603e117d68d8e2ac6bc43ed8f0c56b5776762beb",
+        "r07": "057f246bdcc7d3920e5f7d7f659094e4bee2702d496417382ade31faa323bfe2",
+        "r08": "d6b20bbaa5fad82d2b3415486b76e456985ca71276cd766f0ab255133b4e9454",
+        "r10": "9c40b73b8d0a54461f4ae26d0339ba0106eeab4f535eb27c5652ebb2762f0eee"
+      }
+    },
+    "3m": {
+      "occupied_windows": 10,
+      "possible_windows": 10,
+      "empty_windows": 0,
+      "windows_with_no_RR": 0,
+      "beat_count": 3191,
+      "rr_count": 3186,
+      "python_sql_exact_rows": 10,
+      "chain_last_sha256": {
+        "r01": "515da7d0f16f5672dd54cb0de94742711b401eefa3ba4eeeab2a8d1af36eeb04",
+        "r04": "20aa567c530c49ebe2fcab1387a3e0481fc553b6a79b54616188857b0ee95f54",
+        "r07": "e85f6714210b5232b6496b9fe3c6fc1668a6a9c330ee4641c2380884c86d00ed",
+        "r08": "d1de7116d88ca7f9d4a4330892e41423f09e6b5c82053a2c6e2626dcf3c89bf1",
+        "r10": "5eb84eeed059a7ebbcb42591df66453db1087755341c99927a9718575155a8a8"
+      }
+    },
+    "5m": {
+      "occupied_windows": 5,
+      "possible_windows": 5,
+      "empty_windows": 0,
+      "windows_with_no_RR": 0,
+      "beat_count": 3191,
+      "rr_count": 3186,
+      "python_sql_exact_rows": 5,
+      "chain_last_sha256": {
+        "r01": "fdb629125c232573ad40f21604c22e3eb838ca2763341186d047647986bc9eb0",
+        "r04": "932073b25feace06c579113b3ad2ab831bfc93bbaeba5a355dc21dbf35ddd150",
+        "r07": "94f4be7e8ce12fc78be5bee17462775063cab99e215028ed14d1dfd24fb1e9de",
+        "r08": "127ff40f141ebb9c2ad5c4bcefdae79a92eb1e4daa2a4ac59f9eb13fcb3bc592",
+        "r10": "c5a597583b6d0a479bfc6b69dbc9de23f012417fc48c27a6bdebc1adaa010ddb"
+      }
+    }
+  },
+  "total_candle_rows": 5196
+}

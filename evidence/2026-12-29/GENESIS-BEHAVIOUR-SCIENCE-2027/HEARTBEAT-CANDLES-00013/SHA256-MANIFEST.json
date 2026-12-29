@@ -1,0 +1,13 @@
+{
+  "README.md": "38b007ecceb27b5683d747d754cabaa20570785c75f6e3f90576280488dc2451",
+  "SRBMPR-GEN-2027-00013-Heartbeat-Candle-Measurements.pdf": "a090d515fe654150f66ee29917fa595780519eb96f2c5c987a2ea17bd2c4e10d",
+  "SRBMPR-Heartbeat-Candle-Evidence.zip": "f00e9b022dc16489bdc74951ae62527cec5bbac4af42116f6ef74337669d4bfd",
+  "heartbeat-candle-register.csv": "ebfd93f4a487192e001f2392b6603fb9b97bff54c56374ebd71ce88b2c4d506f",
+  "heartbeat-candle-summary.json": "7635b59931a43e975e71d94d1ae7f38d542f4e96cc55dbdd3a4df98c989653b9",
+  "heartbeat-candle-validation.sql": "f27d1520a48b513a2e01448798f6b63d04d0cdc9a384fb27f76ebf4c534ec7e0",
+  "candle_analysis.py": "8eeb77e96cf18dd922dd760f4c611c695caf2d1eeca714908342af03dda45333",
+  "heartbeat-event-register.csv": "f00703998dcec0727ee0873989f7ff79b7e7ad3f295d9060662610e3e8dfb1c8",
+  "heartbeat-summary.json": "9469c677885a1b9b04064053271d9cfd1eccd72b82100bbd26e805867e8baece",
+  "heartbeat-chain-summary.json": "d3e9fd26f09aae12640c5813549abb3e0b5b14e2dddd23a8b7a90353b482af13",
+  "SRBMPR-Heartbeat-Candle-Poster.png": "6d7d91f79538f9060e661b266157657413176bfb9b9b29ebbf0c7ab715263035"
+}
