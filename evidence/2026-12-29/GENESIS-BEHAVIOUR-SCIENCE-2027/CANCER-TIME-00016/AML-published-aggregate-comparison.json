@@ -1,0 +1,50 @@
+{
+  "source_reported_counts_not_raw_patient_data": [
+    {
+      "block_id": "SRBMPR-AML-SOURCE-00016-001",
+      "category": "Linear",
+      "observed_count": 26,
+      "observed_total": 47,
+      "observed_percent": 55.319148936,
+      "source_reported_simulated_count": 642,
+      "source_reported_simulated_total": 943,
+      "simulated_percent": 68.080593849,
+      "difference_percentage_points": -12.761444913,
+      "source_doi": "10.1038/s41586-026-11269-x",
+      "source_location": "Figure 5b; Clonal evolutionary histories",
+      "previous_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "a6646fc6a6f1d0592297588302ec1f96088d8a7c23d4bc1889b4b12c9a3fd106"
+    },
+    {
+      "block_id": "SRBMPR-AML-SOURCE-00016-002",
+      "category": "Clonal interference / branched",
+      "observed_count": 11,
+      "observed_total": 47,
+      "observed_percent": 23.404255319,
+      "source_reported_simulated_count": 301,
+      "source_reported_simulated_total": 943,
+      "simulated_percent": 31.919406151,
+      "difference_percentage_points": -8.515150831,
+      "source_doi": "10.1038/s41586-026-11269-x",
+      "source_location": "Figure 5b; Clonal evolutionary histories",
+      "previous_sha256": "a6646fc6a6f1d0592297588302ec1f96088d8a7c23d4bc1889b4b12c9a3fd106",
+      "sha256": "16483848da4fcfd1501d1fde8402c36b9303ab60759e579639db4d4fa4246b0e"
+    },
+    {
+      "block_id": "SRBMPR-AML-SOURCE-00016-003",
+      "category": "Late or undetected",
+      "observed_count": 10,
+      "observed_total": 47,
+      "observed_percent": 21.276595745,
+      "source_reported_simulated_count": 0,
+      "source_reported_simulated_total": 943,
+      "simulated_percent": 0.0,
+      "difference_percentage_points": 21.276595745,
+      "source_doi": "10.1038/s41586-026-11269-x",
+      "source_location": "Figure 5b; Clonal evolutionary histories",
+      "previous_sha256": "16483848da4fcfd1501d1fde8402c36b9303ab60759e579639db4d4fa4246b0e",
+      "sha256": "24100cf989a5aa49687ea04685d2c3a1374e89936c44415ceb36772de6a3c5ae"
+    }
+  ],
+  "validation": "Python & SQLite sums 47, 943; no model rerun, no participant-level data obtained"
+}
