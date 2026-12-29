@@ -1,0 +1,52 @@
+public_register_id,sent_dubai,country,institution,purpose,attachments,status
+SRB256-OUTREACH-001,2026-12-29 16:34:52,UAE,Ministry of Health and Prevention,UAE scientific review,1,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-002,2026-12-29 16:34:52,UAE,Abu Dhabi University,UAE scientific review,1,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-003,2026-12-29 16:34:53,UAE,Mohammed Bin Rashid University,UAE scientific review,1,AUTOMATED_LEAVE_NOTICE
+SRB256-OUTREACH-004,2026-12-29 16:34:54,UAE,Dubai Health Genomics,UAE scientific review,1,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-005,2026-12-29 16:34:55,UAE,Fakih IVF,UAE scientific review,1,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-006,2026-12-29 16:34:56,UAE,ART Fertility Clinics,UAE scientific review,1,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-007,2026-12-29 16:34:57,UAE,United Arab Emirates University,UAE scientific review,1,BOUNCE_CONFIRMED
+SRB256-OUTREACH-008,2026-12-29 17:16:25,Pakistan,Aga Khan University,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-009,2026-12-29 17:16:26,India,Nitte University Centre for Science Education and Research,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-010,2026-12-29 17:16:27,India,Yenepoya Medical College Hospital,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-011,2026-12-29 17:16:29,South Africa,South African Medical Research Council,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-012,2026-12-29 17:16:30,India,Manipal Academy of Higher Education / KMC,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-013,2026-12-29 17:16:31,India,A.J. Institute of Medical Sciences,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-014,2026-12-29 17:16:32,India,A.J. Hospital,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-015,2026-12-29 17:16:33,United Kingdom,University College London Hospitals,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-016,2026-12-29 17:16:34,India,Indian Council of Medical Research,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-017,2026-12-29 17:16:36,Malaysia,Universiti Malaya Medical Centre,Clinical review,2,AUTOMATED_LEAVE_NOTICE
+SRB256-OUTREACH-018,2026-12-29 17:16:37,India,Manipal Academy of Higher Education / KMC,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-019,2026-12-29 17:16:38,India,Father Muller Research Centre,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-020,2026-12-29 17:16:40,India,Indian Institute of Science,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-021,2026-12-29 17:16:41,India,St John’s Research Institute,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-022,2026-12-29 17:16:42,Pakistan,Aga Khan University,Clinical review,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-023,2026-12-29 18:00:54,UAE,Federal Competitiveness and Statistics Centre,Data authority inquiry,0,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-024,2026-12-29 18:00:55,UAE,Digital Dubai,Data authority inquiry,0,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-025,2026-12-29 20:03:55,United States,Harvard Medical School,Reproducibility review,3,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-026,2026-12-29 20:04:01,Germany,Max Planck Institute for Biology of Ageing,Reproducibility review,3,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-027,2026-12-29 20:04:07,Japan,RIKEN,Reproducibility review,3,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-028,2026-12-29 20:04:13,Singapore,Genome Institute of Singapore / A*STAR,Reproducibility review,3,BOUNCE_CONFIRMED
+SRB256-OUTREACH-029,2026-12-29 20:04:20,Australia,WEHI,Reproducibility review,3,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-030,2026-12-29 21:02:29,Malaysia,Universiti Malaya Medical Centre,Research follow-up,7,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-031,2026-12-29 21:04:02,United States,Harvard Medical School,Two-domain review,7,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-032,2026-12-29 21:04:19,Germany,Max Planck Institute for Biology of Ageing,Two-domain review,7,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-033,2026-12-29 21:04:36,Japan,RIKEN,Two-domain review,7,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-034,2026-12-29 21:04:52,Australia,WEHI,Two-domain review,7,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-035,2026-12-29 21:05:10,India,Indian Council of Medical Research,Two-domain review,7,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-036,2026-12-29 21:05:26,South Africa,South African Medical Research Council,Two-domain review,7,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-037,2026-12-29 21:05:40,United Kingdom,University College London Hospitals,Two-domain review,7,BOUNCE_CONFIRMED
+SRB256-OUTREACH-038,2026-12-29 21:05:58,Pakistan,Aga Khan University,Two-domain review,7,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-039,2026-12-29 21:06:15,UAE,Abu Dhabi University,Two-domain review,7,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-040,2026-12-29 21:52:09,UAE,The National,Editorial inquiry,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-041,2026-12-29 21:52:14,UAE,Khaleej Times,Editorial inquiry,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-042,2026-12-29 21:52:20,India,Deccan Herald,Editorial inquiry,2,BOUNCE_CONFIRMED
+SRB256-OUTREACH-043,2026-12-29 21:52:25,United States,Science News,Editorial inquiry,2,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-044,2026-12-29 23:09:01,India,Mangaluru District Legal Services Authority,Public-interest legal guidance,1,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-045,2026-12-29 23:37:18,Saudi Arabia,Saudi National Institute of Health,Dual-hash review,3,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-046,2026-12-29 23:37:24,Qatar,Qatar Biomedical Research Institute,Dual-hash review,3,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-047,2026-12-29 23:37:35,Bahrain,RCSI Bahrain,Dual-hash review,3,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-048,2026-12-29 23:37:43,Somalia,Mogadishu Institute of Health,Dual-hash review,3,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-049,2026-12-29 23:37:48,Kenya,Kenya Medical Research Institute,Dual-hash review,3,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-050,2026-12-29 23:37:54,Bangladesh,"icddr,b",Dual-hash review,3,SENT_NO_FAILURE_VERIFIED
+SRB256-OUTREACH-051,2026-12-29 23:38:00,India,AIIMS New Delhi,Dual-hash review,3,SENT_NO_FAILURE_VERIFIED
