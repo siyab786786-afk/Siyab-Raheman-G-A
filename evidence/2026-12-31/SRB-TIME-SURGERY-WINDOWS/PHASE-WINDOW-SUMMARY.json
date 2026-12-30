@@ -1,0 +1,70 @@
+{
+  "cross_boundary_counts": {
+    "anesthesia_end_after_case_end": 2037,
+    "operation_ends_after_anesthesia_end": 53,
+    "operation_outside_case": 0,
+    "operation_starts_before_anesthesia": 0,
+    "records_with_all_six_finite_times": 6388
+  },
+  "note": "Intervals overlap by design. Counts are phase records, not additional patients. Times are source elapsed seconds, not clock dates. Negative anesthesia start can precede case zero. Cross-boundary differences require field-definition review and are not medical-error findings. Missing values remain missing. No anatomical part timings or treatment recommendations inferred.",
+  "phase_records": 19164,
+  "phases": {
+    "ANESTHESIA": {
+      "maximum_duration_seconds": 111600.0,
+      "median_duration_seconds": 10500.0,
+      "minimum_duration_seconds": 960.0,
+      "missing": 0,
+      "nonpositive": 1,
+      "records": 6388,
+      "source_end_max_seconds": 110709.0,
+      "source_end_min_seconds": -3691470416.0,
+      "source_fields": [
+        "anestart",
+        "aneend"
+      ],
+      "source_start_max_seconds": 1984.0,
+      "source_start_min_seconds": -19065.0,
+      "starts_before_case_zero": 5861,
+      "valid_positive_intervals": 6387
+    },
+    "CASE": {
+      "maximum_duration_seconds": 62494.0,
+      "median_duration_seconds": 9924.5,
+      "minimum_duration_seconds": 1640.0,
+      "missing": 0,
+      "nonpositive": 0,
+      "records": 6388,
+      "source_end_max_seconds": 62494.0,
+      "source_end_min_seconds": 1640.0,
+      "source_fields": [
+        "casestart",
+        "caseend"
+      ],
+      "source_start_max_seconds": 0.0,
+      "source_start_min_seconds": 0.0,
+      "starts_before_case_zero": 0,
+      "valid_positive_intervals": 6388
+    },
+    "OPERATION": {
+      "maximum_duration_seconds": 57300.0,
+      "median_duration_seconds": 6600.0,
+      "minimum_duration_seconds": 85.0,
+      "missing": 0,
+      "nonpositive": 0,
+      "records": 6388,
+      "source_end_max_seconds": 60697.0,
+      "source_end_min_seconds": 786.0,
+      "source_fields": [
+        "opstart",
+        "opend"
+      ],
+      "source_start_max_seconds": 13461.0,
+      "source_start_min_seconds": 0.0,
+      "starts_before_case_zero": 0,
+      "valid_positive_intervals": 6388
+    }
+  },
+  "source": "https://physionet.org/content/vitaldb/1.0.0/",
+  "source_sha256": "7d6edb471e5eee3fde75e417084240c97bdbf6eff41cbd61e5dace44f1585ecf",
+  "unique_cases": 6388
+}
