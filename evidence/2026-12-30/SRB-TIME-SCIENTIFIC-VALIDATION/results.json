@@ -1,0 +1,101 @@
+{
+  "ptb": {
+    "adjacent_start_intervals": 799,
+    "calendar_times": "patient-specific privacy shift",
+    "cumulative_gap_count_by_seconds": {
+      "1": 0,
+      "10800": 22,
+      "180": 13,
+      "21600": 26,
+      "259200": 201,
+      "3": 0,
+      "32400": 27,
+      "360": 15,
+      "3600": 17,
+      "518400": 329,
+      "540": 15,
+      "6": 0,
+      "60": 0,
+      "777600": 420,
+      "86400": 80,
+      "9": 0
+    },
+    "mi_patients": 4670,
+    "mi_records": 5469,
+    "mi_repeat_patients": 593,
+    "mi_timestamps_present": 5469,
+    "source_window_seconds": 10,
+    "total_records": 21799,
+    "unique_ecg_ids": 21799,
+    "unique_patients": 18869
+  },
+  "source_sha256": {
+    "ptb_metadata": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+    "scp_statements": "ad05b0b1fcae83bb1230755ad9cfc7c96f303feddc08a4a9ad5bdc9ca63bac8f",
+    "xu_zip": "1f3a6d70e620ed6b085212e66590a55e1245a01b5893ed30c3c9d7f36972f5d4"
+  },
+  "xu": {
+    "Q1": {
+      "age_column_present": false,
+      "aki_counts": {
+        "0": 276,
+        "1": 1028
+      },
+      "declared_lab_window_hours": [
+        -48,
+        24
+      ],
+      "fields": 34,
+      "group_counts": {
+        "0": 916,
+        "1": 388
+      },
+      "individual_event_timestamps_available": false,
+      "patient_linkage_key_available": false,
+      "rows": 1304
+    },
+    "Q2": {
+      "age_column_present": false,
+      "aki_counts": {
+        "0": 276,
+        "1": 1028
+      },
+      "declared_lab_window_hours": [
+        -48,
+        24
+      ],
+      "fields": 71,
+      "group_counts": {
+        "0": 916,
+        "1": 388
+      },
+      "hr_summary": {
+        "max": 114.8333359,
+        "min": 49.5,
+        "n": 1304
+      },
+      "individual_event_timestamps_available": false,
+      "patient_linkage_key_available": false,
+      "rows": 1304
+    },
+    "Q3": {
+      "age_column_present": false,
+      "aki_counts": {
+        "0": 276,
+        "1": 1028
+      },
+      "declared_lab_window_hours": [
+        -48,
+        24
+      ],
+      "fields": 36,
+      "group_counts": {
+        "0": 916,
+        "1": 388
+      },
+      "individual_event_timestamps_available": false,
+      "patient_linkage_key_available": false,
+      "rows": 1304
+    }
+  }
+}
