@@ -1,0 +1,102 @@
+{
+  "title": "SRBMPR | SRB TIME: native source reference boundaries",
+  "authors": [
+    "Siyab Raheman — Founder & Framework Developer",
+    "Raziya Raheman — Co-Founder & Time Researcher"
+  ],
+  "date_gst": "2026-12-31",
+  "interpretation": "Nominal calendar boundaries calculated from source reference dates; not market predictions or biological relationships. Each independent record has a local SHA-256 footprint. Missing exact times remain null.",
+  "records": [
+    {
+      "id": "SRB-GEN-BTC-001",
+      "asset": "Bitcoin mainnet",
+      "origin_type": "block 0 header",
+      "origin_date": "2009-01-03",
+      "utc_time": "2009-01-03T18:15:05Z",
+      "native_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+      "nonce": 2083236893,
+      "network_genesis_hash": null,
+      "source": "https://blockstream.info/api/block/000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f/header",
+      "verification": "80-byte header double-SHA256 reproduced",
+      "calendar_month_window_ends": {
+        "3": "2009-04-03",
+        "6": "2009-07-03",
+        "9": "2009-10-03"
+      },
+      "nine_day_window_end_date": "2009-01-12",
+      "nine_hour_minute_second_windows": {
+        "9h": "2009-01-04T03:15:05+00:00",
+        "9m": "2009-01-03T18:24:05+00:00",
+        "9s": "2009-01-03T18:15:14+00:00"
+      },
+      "srb_record_sha256": "79db331dfab53a2fed2e6c24a08dfc244b3e35471714c7fe7cf03fad5d2a3b6b"
+    },
+    {
+      "id": "SRB-GEN-ETH-001",
+      "asset": "Ethereum mainnet",
+      "origin_type": "Frontier launch date; canonical block 0",
+      "origin_date": "2015-07-30",
+      "utc_time": null,
+      "native_header_timestamp": 0,
+      "native_hash": "0xd4e56740f876aef8c010b86a40d5f56745a118d0906a34e69aec8c0db1cb8fa3",
+      "nonce": "0x0000000000000042",
+      "network_genesis_hash": null,
+      "source": "https://blog.ethereum.org/en/2015/07/30/ethereum-launches",
+      "rpc_source": "https://ethereum-rpc.publicnode.com",
+      "verification": "Fresh eth_getBlockByNumber(0): hash, nonce, timestamp field; launch date separate, absolute launch time not used",
+      "calendar_month_window_ends": {
+        "3": "2015-10-30",
+        "6": "2016-01-30",
+        "9": "2016-04-30"
+      },
+      "nine_day_window_end_date": "2015-08-08",
+      "nine_hour_minute_second_windows": null,
+      "srb_record_sha256": "1c9b50975023cb21905ec769610fb7a05211e328a5a3859c8ab9fa114307f872"
+    },
+    {
+      "id": "SRB-GEN-SOL-001",
+      "asset": "Solana mainnet",
+      "origin_type": "slot 0",
+      "origin_date": "2020-03-16",
+      "utc_time": "2020-03-16T14:29:00Z",
+      "native_hash": "4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZAMdL4VZHirAn",
+      "nonce": null,
+      "network_genesis_hash": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+      "source": "https://explorer.solana.com/block/0",
+      "rpc_source": "https://api.mainnet-beta.solana.com",
+      "verification": "Fresh getGenesisHash and getBlock(0) separately returned different native hashes",
+      "calendar_month_window_ends": {
+        "3": "2020-06-16",
+        "6": "2020-09-16",
+        "9": "2020-12-16"
+      },
+      "nine_day_window_end_date": "2020-03-25",
+      "nine_hour_minute_second_windows": {
+        "9h": "2020-03-16T23:29:00+00:00",
+        "9m": "2020-03-16T14:38:00+00:00",
+        "9s": "2020-03-16T14:29:09+00:00"
+      },
+      "srb_record_sha256": "a331f05e71c03d0e3e94a1cc41882bafd79de9b31a286ebbb774141237c94e52"
+    },
+    {
+      "id": "SRB-GEN-XAU-001",
+      "asset": "Bybit XAUUSDT (gold perpetual)",
+      "origin_type": "venue listing date only; not physical gold genesis",
+      "origin_date": "2026-03-09",
+      "utc_time": null,
+      "native_hash": null,
+      "nonce": null,
+      "network_genesis_hash": null,
+      "source": "https://www.bybit.com/en/learn/crypto-insight/13-march-2026-what-s-new-in-defi-",
+      "verification": "Exchange publication confirms date; direct M5 endpoint returned 403; exact first trade not verified in this run",
+      "calendar_month_window_ends": {
+        "3": "2026-06-09",
+        "6": "2026-09-09",
+        "9": "2026-12-09"
+      },
+      "nine_day_window_end_date": "2026-03-18",
+      "nine_hour_minute_second_windows": null,
+      "srb_record_sha256": "b1f2c31af058928cc7e1c6e84e2fbcdd358c62f24e3490ca973f7593485afd65"
+    }
+  ]
+}
