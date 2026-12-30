@@ -17,3 +17,12 @@
 [SHA-256 file receipts](SHA256SUMS.txt)
 
 Historical and exploratory research; no clinical treatment rule, prediction of death, or investment guarantee is established.
+
+## Free student education and separate Bitcoin reference receipts
+
+- [Free medical-student research review guide](SRBMPR-SUBHANALLAH-Free-Medical-Student-Review.pdf)
+- [Bitcoin reference receipt annex (16 individual PDF receipts)](SRBMPR-Bitcoin-Reference-Receipt-Annex.pdf)
+- [Machine-readable report receipts](BITCOIN-REFERENCE-RECEIPTS.json)
+- [Reproduced Bitcoin Genesis header reference](bitcoin-genesis-reference.json)
+
+The verified Bitcoin Genesis block is an educational reference only. No report hash was submitted to the Bitcoin network, and no clinical or government approval is implied. Existing original PDFs remain byte-identical.

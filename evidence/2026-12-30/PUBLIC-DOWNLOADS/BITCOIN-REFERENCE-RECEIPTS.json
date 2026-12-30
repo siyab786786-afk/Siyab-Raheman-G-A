@@ -1,0 +1,241 @@
+{
+  "purpose": "Per-report integrity receipts with independently verified Bitcoin Genesis block as educational reference. Not an on-chain anchor or certification. No clinical validity is implied.",
+  "bitcoin_reference": {
+    "height": 0,
+    "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+    "header_hex": "0100000000000000000000000000000000000000000000000000000000000000000000003ba3edfd7a7b12b27ac72c3e67768f617fc81bc3888a51323a9fb8aa4b1e5e4a29ab5f49ffff001d1dac2b7c",
+    "header_bytes": 80,
+    "header_double_sha256_match": true,
+    "timestamp_utc": "2009-01-03T18:15:05+00:00",
+    "nonce": 2083236893,
+    "bits": "0x1d00ffff",
+    "source": "https://blockstream.info/api/block/000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f/header",
+    "network_anchoring_of_srbmpr_files": "NOT_PERFORMED"
+  },
+  "reports": [
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-001",
+      "report_title": "Clinical recorded timeline and age coverage",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/research-downloads/clinical-recorded-timeline/SRBMPR-public-report.pdf",
+      "file_sha256": "05fd72204dba179d3c507e7bbf0d90c64bd513bcc8de89d9751fa4fb7e8c7daa",
+      "bytes": 3616,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-002",
+      "report_title": "Death declaration, circulation and recorded time",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/research-downloads/death-declaration-review/SRBMPR-public-report.pdf",
+      "file_sha256": "abbf980c7264d22ea3dff89630a2aed020986f39ee8d153451c6040e7b031c3d",
+      "bytes": 4022,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-003",
+      "report_title": "Country 001: USA registry and clinical demo",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/research-downloads/usa-country-001/SRBMPR-public-report.pdf",
+      "file_sha256": "b9985e64ceb4a3466ea3147a99bd45ad6cdf3af078b146ac64c37abcb27f2130",
+      "bytes": 3775,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-004",
+      "report_title": "Body-time source replay: seven monitored channels",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/research-downloads/body-time-source-replay/SRBMPR-public-report.pdf",
+      "file_sha256": "a555cc3d25dd1cc167116aa68e8f63d95ad786cc3402393608aa092fff6febaf",
+      "bytes": 3803,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-005",
+      "report_title": "Outcome-first: death-anchor reverse audit",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/research-downloads/death-anchor-reverse/SRBMPR-public-report.pdf",
+      "file_sha256": "1e47df1161a5ca684b4fd9a8329975dfc274fabec2e547a858fbeb6098f1222c",
+      "bytes": 3488,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-006",
+      "report_title": "Three, six and nine time layers",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/research-downloads/three-six-nine/SRBMPR-public-report.pdf",
+      "file_sha256": "39f95b923eb59fd8222b8214f874cd1c456cff5d17f477fc7c503444c69933ca",
+      "bytes": 3405,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-007",
+      "report_title": "Time record ledger: IDs and SHA-256 receipts",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/research-downloads/time-record-ledger/SRBMPR-public-report.pdf",
+      "file_sha256": "ca45a1bd304d00d75dc24cef8cc397a256380530e7e0bc78a716a39aa70e3df2",
+      "bytes": 3518,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-008",
+      "report_title": "Final NSE expiry and DFM no-trade boundary",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/research-downloads/nse-expiry-dfm/SRBMPR-public-report.pdf",
+      "file_sha256": "88636ba3f12f662ac295b07af428e31491e01ec4ebe80ebe0650734db51f01eb",
+      "bytes": 3747,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-009",
+      "report_title": "Daily Monthly Clock Proof",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/book/clock-proof/SRBMPR-Daily-Monthly-Clock-Proof.pdf",
+      "file_sha256": "aef4ee80c9ce72a67a1c4877b4e742849b6d25e1c364a4db31526824aa0c411b",
+      "bytes": 86633,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-010",
+      "report_title": "Who Validates the Validator",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/book/historical-results/SRBMPR-Who-Validates-the-Validator.pdf",
+      "file_sha256": "e34215ef4ee70583e6f69056d64fda6f6baeed28b3b7fe18eb82212716e0dd3c",
+      "bytes": 8885719,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-011",
+      "report_title": "Pilot Case 01",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/book/pilot/SRBMPR-Pilot-Case-01.pdf",
+      "file_sha256": "11e5bc23ad08f5bd69a27f3d2a17b19b7b06cbcdb8fbdf8b517be97246393ee1",
+      "bytes": 12223,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-012",
+      "report_title": "Pilot Case 02",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/book/pilot/SRBMPR-Pilot-Case-02.pdf",
+      "file_sha256": "2ff0f495fae9bdc55e89d6603acc6e3b63aa2880a04e544f2a619c9728164a42",
+      "bytes": 21125,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-013",
+      "report_title": "Market and Heartbeat Evidence",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/book/research-directory/SRBMPR-Market-and-Heartbeat-Evidence.pdf",
+      "file_sha256": "664b51c2bcbc18777901c9695fff8ad4c03af341b2a4c49de3d362da4805c7cd",
+      "bytes": 402385,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-014",
+      "report_title": "2026 12 21 Market Data Audit Public",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/book/research-evidence-archive/SRBMPR_2026-12-21_Market_Data_Audit_Public.pdf",
+      "file_sha256": "63d190d17da6066417f73a2faeb26f1837eff7e587aba49e092bfd3752044c99",
+      "bytes": 13074,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-015",
+      "report_title": "Same Behavior Chapter",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/book/same-behavior-cycles/SRBMPR-Same-Behavior-Chapter.pdf",
+      "file_sha256": "262a0c5b906e8c782d306d131d44a75470e525da811f8724828557c3fe17c6e5",
+      "bytes": 3734287,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    },
+    {
+      "receipt_id": "SRB256-PUBLIC-20261230-016",
+      "report_title": "11 Proof Field Guide",
+      "report_url": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/evidence/SRBMPR_11_Proof_Field_Guide.pdf",
+      "file_sha256": "b9ee0fee96d5cd9722ca29e03fa37f01a84a7804d3619cd7ab33fb8fa1ba2a22",
+      "bytes": 2419981,
+      "bitcoin_reference": {
+        "block_height": 0,
+        "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "block_header_time_utc": "2009-01-03T18:15:05+00:00",
+        "block_nonce": 2083236893,
+        "network_anchor_status": "REFERENCE_ONLY / NO TRANSACTION"
+      }
+    }
+  ]
+}

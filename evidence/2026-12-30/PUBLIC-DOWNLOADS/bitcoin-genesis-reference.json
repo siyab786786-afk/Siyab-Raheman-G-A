@@ -1,0 +1,12 @@
+{
+  "height": 0,
+  "block_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+  "header_hex": "0100000000000000000000000000000000000000000000000000000000000000000000003ba3edfd7a7b12b27ac72c3e67768f617fc81bc3888a51323a9fb8aa4b1e5e4a29ab5f49ffff001d1dac2b7c",
+  "header_bytes": 80,
+  "header_double_sha256_match": true,
+  "timestamp_utc": "2009-01-03T18:15:05+00:00",
+  "nonce": 2083236893,
+  "bits": "0x1d00ffff",
+  "source": "https://blockstream.info/api/block/000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f/header",
+  "network_anchoring_of_srbmpr_files": "NOT_PERFORMED"
+}
