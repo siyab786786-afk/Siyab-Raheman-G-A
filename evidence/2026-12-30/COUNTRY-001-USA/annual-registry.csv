@@ -1,0 +1,11 @@
+year,registry_cases,admitted,discharged_alive,reported_survival_pct,recalculated_survival_pct,source_sha256,source_pdf
+2016,61647,17803,6670,10.8,10.8197,efe7042bbb1ccc1c4212deca2e71bac671c8a2b3287374dffadf367079aef249,https://mycares.net/sitepages/uploads/2017/2016%20Non-Traumatic%20National%20Summary%20Report.pdf
+2017,76215,21414,7949,10.4,10.4297,b056474779aa3ec2d7d6fd5405229555dda558d1660810d57e1ae41d1d1f7bb4,https://mycares.net/sitepages/uploads/2018/2017%20Non-Traumatic%20National%20Summary%20Report.pdf
+2018,81864,23083,8490,10.4,10.3709,0adc9e5e76dbe7930c280d46f7959afe365fa909e68680b168ea11c7960ca8a3,https://mycares.net/sitepages/uploads/2019/2018%20Non-Traumatic%20National%20Summary%20Report.pdf
+2019,100956,28188,10641,10.5,10.5402,6df2e318fc6eaac8dcb0a79e3f51916fd12511931862e99fa160861f37b6c750,https://mycares.net/sitepages/uploads/2020/2019%20Non-Traumatic%20National%20Summary%20Report.pdf
+2020,127376,30608,11419,9,8.9648,e7c69564817026121b9c98046b895472a5897ec3c0d36a118307a1bec50a01bf,https://mycares.net/sitepages/uploads/2021/2020%20Non-Traumatic%20National%20Summary%20Report.pdf
+2021,146924,36294,13403,9.1,9.1224,e1db40a0b7e7bd534e5fe6483c3b33505a08a20e6273f4fe2ad8f8951c37c891,https://mycares.net/sitepages/uploads/2022/2021%20Non-Traumatic%20National%20Summary%20Report.pdf
+2022,147736,36782,13794,9.3,9.3369,ecb9b243555b6e4a9e37c14a93d1512bf05351dd0252ec12629f727be27627a3,https://mycares.net/sitepages/uploads/2023/2022%20Non-Traumatic%20National%20Summary%20Report.pdf
+2023,139822,36492,14300,10.2,10.2273,78aeb0bf9ba8e94885166437d01d028f08e4e7ab6d6b6c788d6b4bc3b1a65433,https://mycares.net/sitepages/uploads/2024/2023%20National%20Non-Traumatic%20CARES%20Summary%20Report.pdf
+2024,137119,35181,14390,10.5,10.4945,f576975606d896c42ca218a86732a694b2551b081de8b7f36320bff7ca22205c,https://mycares.net/sitepages/uploads/2025/CARES%202024%20Non-Traumatic%20National%20Summary%20Report%20.pdf
+2025,140427,35588,14768,10.5,10.5165,5775e15ca540e7e8325cd16fc347c7efb84c019148b76e4e5267f0e368ca72d7,https://mycares.net/sitepages/uploads/2026/CARES%202025%20Non-Traumatic%20National%20Summary%20Report.pdf
