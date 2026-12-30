@@ -1,0 +1,24 @@
+{
+  "cumulative_duration_leq_seconds": {
+    "10800": 4673,
+    "180": 3,
+    "21600": 6165,
+    "32400": 6367,
+    "360": 12,
+    "3600": 1700,
+    "540": 12,
+    "60": 0
+  },
+  "interpretation": "Recorded procedure start/end difference; not a treatment recommendation, target duration, cause of outcome, or proof of clinical error.",
+  "maximum_seconds": 57300.0,
+  "median_seconds": 6600.0,
+  "minimum_seconds": 85.0,
+  "missing_durations": 0,
+  "nonpositive_durations": 0,
+  "original_source_sha256": "7d6edb471e5eee3fde75e417084240c97bdbf6eff41cbd61e5dace44f1585ecf",
+  "over_9_hours": 21,
+  "source": "https://physionet.org/content/vitaldb/1.0.0/",
+  "source_rows": 6388,
+  "unique_case_ids": 6388,
+  "valid_positive_durations": 6388
+}
