@@ -1,0 +1,5 @@
+a282259ca2ce859fd033ceea53ce403f8d1b8b638a76d3d920298403c4f31b37  SRBMPR-2026-Annual-Research-Report.md
+faaae3c48e46f80fe44a6e9f0a5da8bbc52e01c58feb4878df7df279c79a51cf  SRBMPR-2026-Annual-Research-Report.html
+cbea3f783a11f6c75d3a83a72490740cc27e926b14a2bc1d111bdcf5434b40f4  SRBMPR-2026-Annual-Research-Report.pdf
+6374d0be6b37641e7c995a4fc92c148f0845d317f30f7424bd895c3ee665d851  SRBMPR-2026-Public-Evidence-Index.csv
+f43957dda4f50d4884f79494da6820b860c8a15534c8594106c650b3a3c514c6  SRBMPR-2026-Annual-Article-LinkedIn-Draft.md
