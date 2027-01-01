@@ -1,0 +1,33 @@
+period_start,series,value,units,source_url
+2025-01-01,FHFA All Transactions HPI: Sacramento-Roseville-Folsom,403.38,Index 1995 Q1=100,https://fred.stlouisfed.org/data/ATNHPIUS40900Q
+2025-04-01,FHFA All Transactions HPI: Sacramento-Roseville-Folsom,406.28,Index 1995 Q1=100,https://fred.stlouisfed.org/data/ATNHPIUS40900Q
+2025-07-01,FHFA All Transactions HPI: Sacramento-Roseville-Folsom,404.77,Index 1995 Q1=100,https://fred.stlouisfed.org/data/ATNHPIUS40900Q
+2025-10-01,FHFA All Transactions HPI: Sacramento-Roseville-Folsom,406.53,Index 1995 Q1=100,https://fred.stlouisfed.org/data/ATNHPIUS40900Q
+2026-01-01,FHFA All Transactions HPI: Sacramento-Roseville-Folsom,408.38,Index 1995 Q1=100,https://fred.stlouisfed.org/data/ATNHPIUS40900Q
+2026-04-01,FHFA All Transactions HPI: Sacramento-Roseville-Folsom,407.45,Index 1995 Q1=100,https://fred.stlouisfed.org/data/ATNHPIUS40900Q
+2026-07-01,FHFA All Transactions HPI: Sacramento-Roseville-Folsom,407.34,Index 1995 Q1=100,https://fred.stlouisfed.org/data/ATNHPIUS40900Q
+2025-01-01,Metro median asking price,615000,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2025-02-01,Metro median asking price,619000,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2025-03-01,Metro median asking price,625000,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2025-04-01,Metro median asking price,633570,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2025-05-01,Metro median asking price,639000,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2025-06-01,Metro median asking price,632463,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2025-07-01,Metro median asking price,625000,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2025-08-01,Metro median asking price,619970,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2025-09-01,Metro median asking price,615745,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2025-10-01,Metro median asking price,610000,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2025-11-01,Metro median asking price,615000,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2025-12-01,Metro median asking price,599980,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2026-01-01,Metro median asking price,599000,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2026-02-01,Metro median asking price,601195,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2026-03-01,Metro median asking price,621395,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2026-04-01,Metro median asking price,628520,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2026-05-01,Metro median asking price,634900,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2026-06-01,Metro median asking price,629500,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2026-07-01,Metro median asking price,625000,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2026-08-01,Metro median asking price,615000,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2026-09-01,Metro median asking price,599950,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2026-10-01,Metro median asking price,599000,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2026-11-01,Metro median asking price,588625,USD,https://fred.stlouisfed.org/data/MEDLISPRI40900
+2026-11-01,Metro new listings,1466,count,https://fred.stlouisfed.org/series/NEWLISCOU40900
+2026-11-01,Metro active listing count year-on-year,9.77,percent,https://fred.stlouisfed.org/series/ACTLISCOUYY40900

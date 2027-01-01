@@ -1,0 +1,224 @@
+geoid,place,latitude,longitude,distance_km,band,land_sq_miles,source_vintage,source_url
+0624638,Folsom city,38.666857,-121.142279,0.000,0-25 km,27.881,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0654092,Orangevale CDP,38.689359,-121.223077,7.447,0-25 km,11.451,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0621880,El Dorado Hills CDP,38.676082,-121.0477,8.275,0-25 km,48.467,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0623294,Fair Oaks CDP,38.65014,-121.251295,9.647,0-25 km,10.876,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0630345,Gold River CDP,38.627475,-121.24906,10.255,0-25 km,2.658,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0630693,Granite Bay CDP,38.763501,-121.169053,10.995,0-25 km,21.548,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0659444,Rancho Cordova city,38.577278,-121.236225,12.877,0-25 km,34.569,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0613588,Citrus Heights city,38.69481,-121.287953,13.021,0-25 km,14.216,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0610256,Cameron Park CDP,38.674019,-120.988337,13.388,0-25 km,11.227,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0611390,Carmichael CDP,38.630812,-121.325636,16.420,0-25 km,15.334,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0643140,Loomis town,38.809358,-121.195383,16.501,0-25 km,7.229,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0671554,Shingle Springs CDP,38.665855,-120.936208,17.892,0-25 km,8.197,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0624722,Foothill Farms CDP,38.686732,-121.347478,17.950,0-25 km,4.2,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0646226,Mather CDP,38.548362,-121.283841,18.025,0-25 km,10.025,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0659506,Rancho Murieta CDP,38.515417,-121.066845,18.071,0-25 km,11.883,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0662364,Rocklin city,38.806868,-121.249696,18.143,0-25 km,19.81,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0662938,Roseville city,38.770296,-121.319634,19.211,0-25 km,44.087,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0602210,Antelope CDP,38.71533,-121.360962,19.730,0-25 km,6.836,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0651924,North Highlands CDP,38.671331,-121.372134,19.962,0-25 km,8.808,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0656546,Penryn CDP,38.848217,-121.169809,20.307,0-25 km,1.903,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0640410,La Riviera CDP,38.568538,-121.354962,21.470,0-25 km,1.9,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0651000,Newcastle CDP,38.866528,-121.131979,22.220,0-25 km,2.392,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0602553,Arden-Arcade CDP,38.600647,-121.384643,22.302,0-25 km,15.895,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0644760,McClellan Park CDP,38.662896,-121.401656,22.524,0-25 km,4.068,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0662910,Rosemont CDP,38.547729,-121.355371,22.766,0-25 km,4.387,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0614450,Cold Springs CDP,38.74644,-120.873807,24.920,0-25 km,0.975,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0603204,Auburn city,38.895075,-121.076739,26.005,25-50 km,7.177,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0660942,Rio Linda CDP,38.687502,-121.441682,26.092,25-50 km,9.927,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0614764,Coloma CDP,38.802616,-120.894635,26.254,25-50 km,3.355,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0619220,Diamond Springs CDP,38.69195,-120.838757,26.495,25-50 km,16.64,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0682852,Vineyard CDP,38.474035,-121.323995,26.632,25-50 km,18.748,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0622524,Elverta CDP,38.718464,-121.445475,26.932,25-50 km,8.842,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0641474,Lincoln city,38.87794,-121.304012,27.340,25-50 km,28.812,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0603205,Auburn Lake Trails CDP,38.886238,-120.979699,28.173,25-50 km,12.727,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0685880,Wilton CDP,38.412977,-121.212718,28.887,25-50 km,29.002,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0651637,North Auburn CDP,38.930693,-121.081081,29.813,25-50 km,7.789,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0664000,Sacramento city,38.567694,-121.468161,30.384,25-50 km,98.651,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0624498,Florin CDP,38.48315,-121.404326,30.598,25-50 km,8.688,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0657540,Placerville city,38.731116,-120.797677,30.747,25-50 km,5.84,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0627130,Fruitridge Pocket CDP,38.532613,-121.455807,31.067,25-50 km,0.592,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0641142,Lemon Hill CDP,38.517232,-121.457279,32.036,25-50 km,1.64,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0657834,Plymouth city,38.470406,-120.868636,32.298,25-50 km,2.648,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0655800,Parkway CDP,38.499293,-121.452011,32.741,25-50 km,2.409,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0619976,Drytown CDP,38.441496,-120.860469,35.049,25-50 km,3.256,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0622020,Elk Grove city,38.414621,-121.384961,35.102,25-50 km,42.601,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0661124,River Pines CDP,38.545458,-120.742909,37.236,25-50 km,0.202,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0684816,West Sacramento city,38.554368,-121.548663,37.460,25-50 km,21.47,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0623980,Fiddletown CDP,38.506864,-120.760149,37.678,25-50 km,4.555,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0636672,Ione city,38.362862,-120.947685,37.806,25-50 km,4.581,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0671414,Sheridan CDP,38.971086,-121.341903,37.993,25-50 km,25.533,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0629350,Georgetown CDP,38.911353,-120.834624,38.081,25-50 km,15.128,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0646632,Meadow Vista CDP,39.003381,-121.043702,38.382,25-50 km,5.281,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0625590,Freeport CDP,38.462935,-121.502107,38.638,25-50 km,0.051,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0601514,Amador City city,38.418994,-120.823263,39.107,25-50 km,0.31,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0613854,Clay CDP,38.314038,-121.159591,39.261,25-50 km,6.756,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0610270,Camino CDP,38.742265,-120.680811,40.912,25-50 km,2.571,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0639690,Lake of the Pines CDP,39.038746,-121.061341,41.942,25-50 km,2.527,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0677392,Sutter Creek city,38.392445,-120.798969,42.695,25-50 km,2.698,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0633294,Herald CDP,38.284678,-121.231111,43.194,25-50 km,7.879,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0680560,Trowbridge CDP,38.926385,-121.514845,43.304,25-50 km,6.78,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0625506,Franklin CDP,38.367521,-121.461629,43.357,25-50 km,2.106,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0620900,East Nicolaus CDP,38.910044,-121.544319,44.107,25-50 km,4.582,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0646100,Martell CDP,38.367749,-120.806962,44.241,25-50 km,2.187,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0613784,Clarksburg CDP,38.419335,-121.541617,44.314,25-50 km,2.029,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0651336,Nicolaus CDP,38.89819,-121.572837,45.327,25-50 km,3.117,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0608828,Buena Vista CDP,38.297487,-120.917402,45.498,25-50 km,1.688,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0685012,Wheatland city,39.031163,-121.389996,45.838,25-50 km,8.122,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0660970,Rio Oso CDP,38.951823,-121.530974,46.242,25-50 km,6.5,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0624834,Foresthill CDP,39.005286,-120.831355,46.275,25-50 km,11.185,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0628112,Galt city,38.268458,-121.298952,46.352,25-50 km,7.826,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0634484,Hood CDP,38.369291,-121.515488,46.358,25-50 km,0.315,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0610044,Camanche Village CDP,38.266481,-120.986575,46.538,25-50 km,5.437,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0636980,Jackson city,38.348489,-120.772822,47.819,25-50 km,3.583,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0658030,Pollock Pines CDP,38.757641,-120.590957,48.889,25-50 km,8.624,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0622104,El Macero CDP,38.544019,-121.685168,49.112,25-50 km,0.587,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0610042,Camanche North Shore CDP,38.244218,-120.953915,49.775,25-50 km,2.332,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0657829,Plumas Lake CDP,38.978636,-121.557885,49.982,25-50 km,11.837,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0614498,Colfax city,39.093799,-120.953222,50.215,50-100 km,1.406,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0642142,Lockwood CDP,38.486691,-120.603425,50.946,50-100 km,5.437,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0619440,Dogtown CDP,38.208667,-121.154809,50.960,50-100 km,12.967,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0683094,Volcano CDP,38.450614,-120.621768,51.250,50-100 km,1.4,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0657148,Pine Grove CDP,38.40304,-120.657087,51.396,50-100 km,7.484,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0614708,Collierville CDP,38.212831,-121.264972,51.604,50-100 km,6.595,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0601360,Alta Sierra CDP,39.126174,-121.049085,51.707,50-100 km,8.321,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0616714,Courtland CDP,38.332911,-121.557026,51.783,50-100 km,1.8,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0638800,Knights Landing CDP,38.797972,-121.717447,51.977,50-100 km,0.54,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0604576,Beale AFB CDP,39.106892,-121.361327,52.474,50-100 km,10.093,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0686328,Woodland city,38.671543,-121.750501,52.807,50-100 km,16.795,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0631302,Grizzly Flats CDP,38.635696,-120.535435,52.811,50-100 km,6.629,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0618100,Davis city,38.556147,-121.737793,53.187,50-100 km,10.044,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0662168,Robbins CDP,38.866948,-121.707092,53.786,50-100 km,2.589,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0683304,Wallace CDP,38.199243,-120.966573,54.202,50-100 km,4.585,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0659896,Red Corral CDP,38.412132,-120.607102,54.487,50-100 km,6.303,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0678568,Thornton CDP,38.229659,-121.426063,54.535,50-100 km,2.133,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0657330,Pioneer CDP,38.433759,-120.586077,54.875,50-100 km,3.938,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0648480,Mokelumne Hill CDP,38.308484,-120.705617,55.067,50-100 km,3.079,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0610536,Campo Seco CDP,38.220743,-120.859054,55.400,50-100 km,1.304,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0681302,University of California-Davis CDP,38.537786,-121.758668,55.453,50-100 km,1.643,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0655310,Paloma CDP,38.260552,-120.764426,55.888,50-100 km,0.327,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0600156,Acampo CDP,38.173529,-121.279892,56.150,50-100 km,0.938,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0601518,Amador Pines CDP,38.489631,-120.533305,56.486,50-100 km,4.85,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0686230,Woodbridge CDP,38.172053,-121.308909,56.903,50-100 km,3.014,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0683374,Walnut Grove CDP,38.254284,-121.535816,57.260,50-100 km,10.201,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0642104,Lockeford CDP,38.151102,-121.153973,57.358,50-100 km,8.341,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0608680,Buckhorn CDP,38.454797,-120.532334,58.040,50-100 km,4.932,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0653714,Olivehurst CDP,39.079461,-121.556659,58.239,50-100 km,8.414,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0686804,Yolo CDP,38.740463,-121.809324,58.459,50-100 km,1.373,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0656518,Penn Valley CDP,39.195297,-121.194153,58.931,50-100 km,2.121,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0682562,Victor CDP,38.138465,-121.19876,58.960,50-100 km,1.263,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0684732,West Point CDP,38.406819,-120.542592,59.638,50-100 km,3.89,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0681890,Valley Springs CDP,38.189378,-120.825279,59.845,50-100 km,0.84,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0629714,Glencoe CDP,38.353042,-120.57329,60.569,50-100 km,5.565,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0672282,Smartsville CDP,39.205275,-121.292925,61.271,50-100 km,0.717,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0641572,Linda CDP,39.124142,-121.542173,61.508,50-100 km,8.586,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0642202,Lodi city,38.12161,-121.290765,61.994,50-100 km,13.681,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0630798,Grass Valley city,39.220305,-121.052654,62.027,50-100 km,5.996,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0663106,Rough and Ready CDP,39.234023,-121.138022,63.067,50-100 km,3.173,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0639885,Lake Wildwood CDP,39.23324,-121.19773,63.161,50-100 km,3.058,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0659220,Rail Road Flat CDP,38.335576,-120.550131,63.342,50-100 km,17.381,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0649045,Monument Hills CDP,38.664105,-121.875389,63.651,50-100 km,3.988,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0619402,Dixon city,38.447512,-121.824223,64.117,50-100 km,7.1,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0659426,Rancho Calaveras CDP,38.133305,-120.861766,64.167,50-100 km,9.978,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0685810,Wilseyville CDP,38.376483,-120.486844,65.527,50-100 km,7.74,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0620298,Dutch Flat CDP,39.208008,-120.834476,65.799,50-100 km,0.593,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0646170,Marysville city,39.151535,-121.583374,66.039,50-100 km,3.464,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0650874,Nevada City city,39.25961,-121.033347,66.581,50-100 km,2.246,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0664420,San Andreas CDP,38.192691,-120.67318,66.705,50-100 km,10.006,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0686972,Yuba City city,39.129842,-121.641549,67.209,50-100 km,16.57,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0601276,Alta CDP,39.215685,-120.798509,67.884,50-100 km,2.384,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0678232,Terminous CDP,38.115256,-121.489558,68.396,50-100 km,0.977,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0636882,Isleton city,38.161252,-121.604958,69.179,50-100 km,0.44,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0683626,Waterloo CDP,38.036452,-121.184555,70.195,50-100 km,5.435,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0649180,Morada CDP,38.038626,-121.245892,70.438,50-100 km,2.981,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0645064,Madison CDP,38.674988,-121.970254,71.886,50-100 km,1.546,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0641670,Linden CDP,38.01814,-121.101562,72.221,50-100 km,7.409,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0660984,Rio Vista city,38.176672,-121.703406,73.215,50-100 km,6.6,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0649628,Mountain Ranch CDP,38.211721,-120.531115,73.448,50-100 km,3.91,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0686034,Winters city,38.533271,-121.975473,73.913,50-100 km,2.935,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0622146,Elmira CDP,38.352329,-121.907719,75.225,50-100 km,0.531,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0641558,Lincoln Village CDP,38.005471,-121.333843,75.417,50-100 km,0.735,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0632340,Hartley CDP,38.420393,-121.950842,75.472,50-100 km,6.472,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0677378,Sutter CDP,39.155596,-121.749265,75.575,50-100 km,3.025,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0642412,Loma Rica CDP,39.320318,-121.403831,76.096,50-100 km,18.487,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0620228,Dunnigan CDP,38.892643,-121.974184,76.357,50-100 km,5.232,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0622846,Esparto CDP,38.69341,-122.024046,76.598,50-100 km,4.601,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0619416,Dobbins CDP,39.35659,-121.210378,76.920,50-100 km,7.742,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0603209,August CDP,37.979644,-121.26251,77.131,50-100 km,1.256,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0600996,Allendale CDP,38.44299,-121.983313,77.253,50-100 km,6.136,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0656798,Peters CDP,37.975445,-121.043304,77.365,50-100 km,2.526,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0675000,Stockton city,37.976553,-121.308598,78.118,50-100 km,63.296,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0671302,Sheep Ranch CDP,38.207433,-120.460192,78.352,50-100 km,0.543,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0652246,North San Juan CDP,39.37181,-121.106079,78.450,50-100 km,2.423,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0628182,Garden Acres CDP,37.963697,-121.22961,78.558,50-100 km,2.584,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0616651,Country Club CDP,37.968036,-121.340482,79.606,50-100 km,1.917,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0631288,Grimes CDP,39.074154,-121.898775,79.626,50-100 km,2.261,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0681554,Vacaville city,38.358621,-121.968601,79.647,50-100 km,29.874,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0641936,Live Oak city,39.278802,-121.662439,81.560,50-100 km,3.121,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0634428,Honcut CDP,39.332591,-121.538759,81.570,50-100 km,4.236,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0603792,Bangor CDP,39.376087,-121.411654,82.225,50-100 km,13.423,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0638065,Kennedy CDP,37.929042,-121.245783,82.537,50-100 km,1.212,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0683570,Washington CDP,39.359158,-120.790497,82.763,50-100 km,1.901,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0606210,Bethel Island CDP,38.02813,-121.629851,82.778,50-100 km,5.251,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0623630,Farmington CDP,37.929868,-121.004367,82.829,50-100 km,2.542,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0602770,Arnold CDP,38.249049,-120.349327,83.219,50-100 km,8.678,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0614554,College City CDP,39.006085,-122.005134,83.715,50-100 km,2.934,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0602112,Angels city,38.071037,-120.551729,83.904,50-100 km,3.632,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0603316,Avery CDP,38.206826,-120.372262,84.348,50-100 km,0.913,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0646926,Meridian CDP,39.140437,-121.9079,84.629,50-100 km,5.295,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0650034,Murphys CDP,38.136092,-120.443942,84.772,50-100 km,5.425,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0677595,Taft Mosswood CDP,37.911954,-121.282166,84.825,50-100 km,0.465,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0624897,Forest Meadows CDP,38.171801,-120.397737,85.074,50-100 km,3.952,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0657036,Pike CDP,39.427843,-120.999682,85.509,50-100 km,4.322,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0619738,Douglas Flat CDP,38.114619,-120.452862,85.912,50-100 km,0.684,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0619570,Dorrington CDP,38.304479,-120.266321,86.235,50-100 km,4.061,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0632436,Hathaway Pines CDP,38.18993,-120.361546,86.241,50-100 km,1.204,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0659115,Rackerby CDP,39.426114,-121.35419,86.386,50-100 km,2.954,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0608506,Brooks CDP,38.73688,-122.146807,87.517,50-100 km,4.304,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0681652,Vallecito CDP,38.083203,-120.468331,87.541,50-100 km,3.355,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0610676,Camptonville CDP,39.452072,-121.048668,87.685,50-100 km,0.858,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0653070,Oakley city,37.996149,-121.682051,88.197,50-100 km,15.869,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0602420,Arbuckle CDP,39.014185,-122.061041,88.450,50-100 km,1.759,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0677860,Tancred CDP,38.761859,-122.154696,88.472,50-100 km,1.611,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0675630,Suisun City city,38.248334,-122.010066,88.742,50-100 km,4.005,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0612612,Challenge-Brownsville CDP,39.464617,-121.26325,89.320,50-100 km,9.705,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0623182,Fairfield city,38.261965,-122.032389,89.626,50-100 km,41.586,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0626028,French Camp CDP,37.866024,-121.274154,89.790,50-100 km,3.094,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0638772,Knightsen CDP,37.963464,-121.648351,89.815,50-100 km,8.357,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0631260,Gridley city,39.362883,-121.697543,91.056,50-100 km,2.219,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0655086,Palermo CDP,39.430695,-121.522884,91.072,50-100 km,29.162,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0662200,Robinson Mill CDP,39.485626,-121.320164,92.329,50-100 km,1.317,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0616210,Copperopolis CDP,37.939092,-120.625141,92.655,50-100 km,13.314,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0600982,Alleghany CDP,39.46666,-120.841126,92.656,50-100 km,0.349,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0619339,Discovery Bay CDP,37.908131,-121.597196,93.242,50-100 km,5.592,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0630714,Graniteville CDP,39.444366,-120.73603,93.300,50-100 km,1.488,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0631540,Guinda CDP,38.827374,-122.198359,93.309,50-100 km,2.926,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0638646,Kirkwood CDP,38.689265,-120.054979,94.417,50-100 km,4.359,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0649432,Moskowite Corner CDP,38.443369,-122.191038,94.520,50-100 km,2.834,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0638604,Kingvale CDP,39.320997,-120.438309,94.826,50-100 km,0.962,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0614904,Columbia CDP,38.031227,-120.413398,95.055,50-100 km,5.961,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0680896,Tuttletown CDP,38.010386,-120.441176,95.223,50-100 km,7.351,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0681792,Valley Home CDP,37.827241,-120.914343,95.459,50-100 km,1.15,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0602252,Antioch city,37.978418,-121.798345,95.580,50-100 km,29.176,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0614946,Colusa city,39.200023,-122.009481,95.609,50-100 km,4.361,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0608142,Brentwood city,37.935578,-121.71897,95.626,50-100 km,14.865,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0614148,Clipper Mills CDP,39.532424,-121.166552,96.270,50-100 km,1.739,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0606560,Biggs city,39.411509,-121.711375,96.290,50-100 km,1.048,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0624750,Forbestown CDP,39.527584,-121.266222,96.304,50-100 km,6.274,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0673178,South Oroville CDP,39.476554,-121.543878,96.478,50-100 km,2.635,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0654388,Oroville East CDP,39.49362,-121.483755,96.541,50-100 km,21.595,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0640704,Lathrop city,37.808666,-121.317765,96.650,50-100 km,19.862,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0677728,Tahoma CDP,39.058235,-120.141964,96.928,50-100 km,2.594,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0604716,Bear Valley CDP,38.472321,-120.051847,97.236,50-100 km,5.156,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0645484,Manteca city,37.792839,-121.226076,97.462,50-100 km,22.292,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0657456,Pittsburg city,38.01769,-121.900395,97.887,50-100 km,18.663,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0622790,Escalon city,37.791372,-120.999652,98.144,50-100 km,2.278,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0609346,Byron CDP,37.875644,-121.64212,98.205,50-100 km,6.521,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0672492,Soda Springs CDP,39.324788,-120.378665,98.524,50-100 km,0.337,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0663302,Rumsey CDP,38.893308,-122.243647,98.734,50-100 km,2.447,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0654386,Oroville city,39.495151,-121.559937,98.906,50-100 km,13.899,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0631099,Green Valley CDP,38.262182,-122.154265,98.933,50-100 km,8.37,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0647206,Meyers CDP,38.834787,-120.01856,99.219,50-100 km,2.499,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0676015,Sunnyside-Tahoe City CDP,39.148333,-120.170952,99.649,50-100 km,3.481,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
+0638024,Kelly Ridge CDP,39.528803,-121.466259,99.838,50-100 km,1.951,2026,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_place_06.txt
