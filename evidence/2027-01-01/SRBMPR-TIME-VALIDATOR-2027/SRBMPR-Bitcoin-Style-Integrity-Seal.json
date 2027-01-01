@@ -1,0 +1,77 @@
+{
+  "project": "SRBMPR ✍️ | TIME VALIDATOR — SCIENCE TIME EVIDENCE 2027",
+  "authors": [
+    "Siyab Raheman — Time Validator, Founder & Framework Developer",
+    "Raziya Raheman — Co-Founder & Time Researcher"
+  ],
+  "research_seal": {
+    "stamp_id": "SRBMPR-BTCSTYLE-20270101T164127Z",
+    "freeze_id": "FRZ-e25e5e6c0c8db6a3",
+    "lock_id": "LOCK-cca9f2a21ad0906b",
+    "created_utc_local_clock": "2027-01-01T16:41:27+00:00",
+    "method": "Sorted UTF-8 file names; SHA256 of original file bytes; SHA256d = SHA256(SHA256(bytes)); Merkle root of binary SHA256d leaves, concatenate pair bytes then SHA256d; duplicate last leaf on odd counts; display ordinary digest byte order.",
+    "files": [
+      {
+        "name": "SRBMPR-BTC-2026-Source-Witness.zip",
+        "bytes": 59029,
+        "sha256": "1b4acfb4bb7591fd935c2a83769b4c88fba098df12957b656dbfa271624da9b0",
+        "sha256d": "1158b251bb1ebaba64bb05e6359c7886afc31102079eaf11f3cb9fe9ec9f087e"
+      },
+      {
+        "name": "SRBMPR-BTC-2026-Time-Witness.json",
+        "bytes": 45067,
+        "sha256": "608d5af218a0d7fdf15e1ae5892f60b142d0dee664899bddb837a34456fd8751",
+        "sha256d": "4a30eb1b17e507d5e12023e881d7d19cc1a2acdb19f9a853c22620eb82f10787"
+      },
+      {
+        "name": "SRBMPR-Science-Time-Evidence-Episodes.md",
+        "bytes": 11223,
+        "sha256": "5636cfed96dba0ed6c047d8d3f035063a740a0a02edc5314d0ca6ef9f7e051de",
+        "sha256d": "d069fb1ae17d67af554d62ee3423902a4fea5a1f9e9ad0fc0119bde967da7204"
+      },
+      {
+        "name": "SRBMPR-Science-Time-Evidence-Manifest.json",
+        "bytes": 972,
+        "sha256": "bc2e120d184063055406b77bc353501f03900b0e38d186d79f8e8b0372f238c3",
+        "sha256d": "b645467616586b861871c351415d3b77ef4f6153a5247aa84dbdbeeff7be9492"
+      },
+      {
+        "name": "SRBMPR-Science-Time-Evidence-Source-Register.csv",
+        "bytes": 3617,
+        "sha256": "a5f85234e7286eb415db3a4fe22d72e2c70f720208ef8baa07d322034af0c80a",
+        "sha256d": "1f7acdb8e6398cc0388e9980149581f0a17b84cc09293269f1cdc3b84ee4f4e0"
+      },
+      {
+        "name": "verify_bitcoin_seal.py",
+        "bytes": 1821,
+        "sha256": "95070bd56f360429044bdd8c4a7c87c1e6fcbe4eb7c454cdc78672c6396e5b9c",
+        "sha256d": "48a643c4f2dd7f652cad9f3822578d3eb4fd61336a6a683c5cb50970b4ee0d75"
+      }
+    ],
+    "merkle_root_sha256d": "e25e5e6c0c8db6a3cca9f2a21ad0906ba3e1724fd700430fe3f019744c909d03",
+    "status": "LOCAL_FILE_INTEGRITY_PASS",
+    "bitcoin_anchoring": "NOT_SUBMITTED; NO_TXID; NO_CONFIRMATIONS"
+  },
+  "historical_bitcoin_genesis": {
+    "height": 0,
+    "version": 1,
+    "previous_block_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "merkle_root_display_order": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+    "unix_timestamp": 1231006505,
+    "timestamp_utc": "2009-01-03T18:15:05+00:00",
+    "nBits": 486604799,
+    "nonce": 2083236893,
+    "header_bytes": 80,
+    "header_hex": "0100000000000000000000000000000000000000000000000000000000000000000000003ba3edfd7a7b12b27ac72c3e67768f617fc81bc3888a51323a9fb8aa4b1e5e4a29ab5f49ffff001d1dac2b7c",
+    "expected_hash_display_order": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+    "computed_hash_display_order": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+    "target_hex": "00000000ffff0000000000000000000000000000000000000000000000000000",
+    "header_hash_le_target": true,
+    "status": "PASS — historical header only",
+    "sources": [
+      "https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp",
+      "https://developer.bitcoin.org/reference/block_chain.html"
+    ]
+  },
+  "boundary": "Independent reproduction of historical Bitcoin block 0 is a separate witness of the hash algorithm. The research seal is not a Bitcoin block, mining result, blockchain timestamp, medical outcome, or proof of clinical validity. No payment or Bitcoin network transaction."
+}

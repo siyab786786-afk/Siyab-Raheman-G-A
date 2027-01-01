@@ -1,0 +1,15 @@
+{
+  "stamp_id": "SRBMPR-SCIENCE-2027-20270101T164127Z",
+  "freeze_id": "FRZ-e34daeeb0e6572ac",
+  "lock_id": "LOCK-f537ed44b7e644de",
+  "manifest_sha256": "e34daeeb0e6572acf537ed44b7e644debf6cc029e1ffb88a8f118b348c9e4e27",
+  "created_utc": "2027-01-01T16:41:27+00:00",
+  "files_sha256": {
+    "SRBMPR-Science-Time-Evidence-Episodes.md": "5636cfed96dba0ed6c047d8d3f035063a740a0a02edc5314d0ca6ef9f7e051de",
+    "SRBMPR-Science-Time-Evidence-Source-Register.csv": "a5f85234e7286eb415db3a4fe22d72e2c70f720208ef8baa07d322034af0c80a",
+    "SRBMPR-BTC-2026-Source-Witness.zip": "1b4acfb4bb7591fd935c2a83769b4c88fba098df12957b656dbfa271624da9b0",
+    "SRBMPR-BTC-2026-Time-Witness.json": "608d5af218a0d7fdf15e1ae5892f60b142d0dee664899bddb837a34456fd8751"
+  },
+  "scope": "Local integrity seal of private research draft, source register and archival BTC source-witness ZIP/result. No original clinical patient data, blockchain timestamp or clinical endorsement.",
+  "records": 21
+}

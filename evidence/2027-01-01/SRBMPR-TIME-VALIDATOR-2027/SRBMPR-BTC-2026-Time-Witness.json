@@ -1,0 +1,1837 @@
+{
+  "scope": "Binance Spot BTCUSDT original archived OHLC rows retrieved 2027-01-01. Closed 2026 calendar year; selected day and hour only. Not Bitcoin blockchain blocks, not SRBMPR behavior certification, and not full micro-level coverage.",
+  "sources": {
+    "BTCUSDT_1M": {
+      "url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1M&startTime=1767225600000&endTime=1798761599999&limit=1000",
+      "status": 200,
+      "bytes": 2324,
+      "sha256": "cc7102b720ac70f92602fac77a6ed166ddf6ea15764512ad2d2bb19c34cf2e97",
+      "retrieved": "2027-01-01T06:10:00.467031+00:00"
+    },
+    "BTCUSDT_1w": {
+      "url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1w&startTime=1767225600000&endTime=1798761599999&limit=1000",
+      "status": 200,
+      "bytes": 9886,
+      "sha256": "6a392606561c6348ce3c41f843fb428306f7fdc62083dae29b797f5d9da97fa0",
+      "retrieved": "2027-01-01T06:10:02.277014+00:00"
+    },
+    "BTCUSDT_1d": {
+      "url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1767225600000&endTime=1798761599999&limit=1000",
+      "status": 200,
+      "bytes": 67879,
+      "sha256": "c2258e1b0ce979e417a19cb04e7c2c9731052f6457f318cdcef0cebda09dbe8a",
+      "retrieved": "2027-01-01T06:09:55.497305+00:00"
+    },
+    "BTCUSDT_1h_annual_low_day": {
+      "url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1796428800000&endTime=1796515199999&limit=1000",
+      "status": 200,
+      "bytes": 4375,
+      "sha256": "6c44519aacb03c3cf986d1d7466e9d521f5b5de186461e10b0b94765f731457c",
+      "retrieved": "2027-01-01T06:10:04.456453+00:00"
+    },
+    "BTCUSDT_1m_annual_low_hour": {
+      "url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m&startTime=1796475600000&endTime=1796479199999&limit=1000",
+      "status": 200,
+      "bytes": 10483,
+      "sha256": "b31ff147856408c5bb3e1c02ff1a7403b451ee4f6f4ef464c429bde85acc0fd6",
+      "retrieved": "2027-01-01T06:10:05.929394+00:00"
+    },
+    "BTCUSDT_annual_low_agg": {
+      "url": "https://api.binance.com/api/v3/aggTrades?symbol=BTCUSDT&startTime=1796476140000&endTime=1796476199999&limit=1000",
+      "status": 200,
+      "bytes": 121386,
+      "sha256": "6168931f16614c35588e247daf7a050f25064f348740e269b30ad1b56a912271",
+      "retrieved": "2027-01-01T06:10:07.593537+00:00"
+    }
+  },
+  "month_vs_days": [
+    {
+      "open_utc": "2026-01-01T00:00:00+00:00",
+      "close_utc_inclusive": "2026-01-31T23:59:59.999000+00:00",
+      "expected_child_rows": 31,
+      "observed_child_rows": 31,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "87648.21000000",
+        "97924.49000000",
+        "75719.90000000",
+        "78741.09000000"
+      ],
+      "derived_OHLC": [
+        "87648.21000000",
+        "97924.49000000",
+        "75719.90000000",
+        "78741.09000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-02-01T00:00:00+00:00",
+      "close_utc_inclusive": "2026-02-28T23:59:59.999000+00:00",
+      "expected_child_rows": 28,
+      "observed_child_rows": 28,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "78741.10000000",
+        "79424.00000000",
+        "60000.00000000",
+        "66973.26000000"
+      ],
+      "derived_OHLC": [
+        "78741.10000000",
+        "79424.00000000",
+        "60000.00000000",
+        "66973.26000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-03-01T00:00:00+00:00",
+      "close_utc_inclusive": "2026-03-31T23:59:59.999000+00:00",
+      "expected_child_rows": 31,
+      "observed_child_rows": 31,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "66973.26000000",
+        "76000.00000000",
+        "65000.00000000",
+        "68284.48000000"
+      ],
+      "derived_OHLC": [
+        "66973.26000000",
+        "76000.00000000",
+        "65000.00000000",
+        "68284.48000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-04-01T00:00:00+00:00",
+      "close_utc_inclusive": "2026-04-30T23:59:59.999000+00:00",
+      "expected_child_rows": 30,
+      "observed_child_rows": 30,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "68284.49000000",
+        "79485.66000000",
+        "65712.12000000",
+        "76346.57000000"
+      ],
+      "derived_OHLC": [
+        "68284.49000000",
+        "79485.66000000",
+        "65712.12000000",
+        "76346.57000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-05-01T00:00:00+00:00",
+      "close_utc_inclusive": "2026-05-31T23:59:59.999000+00:00",
+      "expected_child_rows": 31,
+      "observed_child_rows": 31,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "76346.58000000",
+        "82850.00000000",
+        "72512.49000000",
+        "73674.39000000"
+      ],
+      "derived_OHLC": [
+        "76346.58000000",
+        "82850.00000000",
+        "72512.49000000",
+        "73674.39000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-06-01T00:00:00+00:00",
+      "close_utc_inclusive": "2026-06-30T23:59:59.999000+00:00",
+      "expected_child_rows": 30,
+      "observed_child_rows": 30,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "73674.39000000",
+        "74092.00000000",
+        "58115.01000000",
+        "58624.71000000"
+      ],
+      "derived_OHLC": [
+        "73674.39000000",
+        "74092.00000000",
+        "58115.01000000",
+        "58624.71000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-07-01T00:00:00+00:00",
+      "close_utc_inclusive": "2026-07-31T23:59:59.999000+00:00",
+      "expected_child_rows": 31,
+      "observed_child_rows": 31,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "58624.71000000",
+        "66956.15000000",
+        "57800.19000000",
+        "62887.88000000"
+      ],
+      "derived_OHLC": [
+        "58624.71000000",
+        "66956.15000000",
+        "57800.19000000",
+        "62887.88000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-08-01T00:00:00+00:00",
+      "close_utc_inclusive": "2026-08-31T23:59:59.999000+00:00",
+      "expected_child_rows": 31,
+      "observed_child_rows": 31,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "62887.88000000",
+        "81478.87000000",
+        "62275.00000000",
+        "78581.29000000"
+      ],
+      "derived_OHLC": [
+        "62887.88000000",
+        "81478.87000000",
+        "62275.00000000",
+        "78581.29000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-09-01T00:00:00+00:00",
+      "close_utc_inclusive": "2026-09-30T23:59:59.999000+00:00",
+      "expected_child_rows": 30,
+      "observed_child_rows": 30,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "78581.30000000",
+        "87395.67000000",
+        "74967.97000000",
+        "83623.60000000"
+      ],
+      "derived_OHLC": [
+        "78581.30000000",
+        "87395.67000000",
+        "74967.97000000",
+        "83623.60000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-10-01T00:00:00+00:00",
+      "close_utc_inclusive": "2026-10-31T23:59:59.999000+00:00",
+      "expected_child_rows": 31,
+      "observed_child_rows": 31,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "83623.59000000",
+        "87220.00000000",
+        "76325.98000000",
+        "77582.02000000"
+      ],
+      "derived_OHLC": [
+        "83623.59000000",
+        "87220.00000000",
+        "76325.98000000",
+        "77582.02000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-11-01T00:00:00+00:00",
+      "close_utc_inclusive": "2026-11-30T23:59:59.999000+00:00",
+      "expected_child_rows": 30,
+      "observed_child_rows": 30,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "77582.02000000",
+        "81196.01000000",
+        "55130.00000000",
+        "59612.76000000"
+      ],
+      "derived_OHLC": [
+        "77582.02000000",
+        "81196.01000000",
+        "55130.00000000",
+        "59612.76000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-12-01T00:00:00+00:00",
+      "close_utc_inclusive": "2026-12-31T23:59:59.999000+00:00",
+      "expected_child_rows": 31,
+      "observed_child_rows": 31,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "59612.77000000",
+        "61500.00000000",
+        "40832.87000000",
+        "49382.95000000"
+      ],
+      "derived_OHLC": [
+        "59612.77000000",
+        "61500.00000000",
+        "40832.87000000",
+        "49382.95000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    }
+  ],
+  "week_vs_days": [
+    {
+      "open_utc": "2026-01-05T00:00:00+00:00",
+      "close_utc_inclusive": "2026-01-11T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "91529.74000000",
+        "94789.08000000",
+        "89311.00000000",
+        "91013.65000000"
+      ],
+      "derived_OHLC": [
+        "91529.74000000",
+        "94789.08000000",
+        "89311.00000000",
+        "91013.65000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-01-12T00:00:00+00:00",
+      "close_utc_inclusive": "2026-01-18T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "91013.66000000",
+        "97924.49000000",
+        "90128.44000000",
+        "93673.14000000"
+      ],
+      "derived_OHLC": [
+        "91013.66000000",
+        "97924.49000000",
+        "90128.44000000",
+        "93673.14000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-01-19T00:00:00+00:00",
+      "close_utc_inclusive": "2026-01-25T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "93673.14000000",
+        "93673.14000000",
+        "86074.72000000",
+        "86670.36000000"
+      ],
+      "derived_OHLC": [
+        "93673.14000000",
+        "93673.14000000",
+        "86074.72000000",
+        "86670.36000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-01-26T00:00:00+00:00",
+      "close_utc_inclusive": "2026-02-01T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "86670.36000000",
+        "90600.00000000",
+        "75700.00000000",
+        "76968.21000000"
+      ],
+      "derived_OHLC": [
+        "86670.36000000",
+        "90600.00000000",
+        "75700.00000000",
+        "76968.21000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-02-02T00:00:00+00:00",
+      "close_utc_inclusive": "2026-02-08T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "76968.22000000",
+        "79360.00000000",
+        "60000.00000000",
+        "70330.38000000"
+      ],
+      "derived_OHLC": [
+        "76968.22000000",
+        "79360.00000000",
+        "60000.00000000",
+        "70330.38000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-02-09T00:00:00+00:00",
+      "close_utc_inclusive": "2026-02-15T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "70330.38000000",
+        "71453.53000000",
+        "65118.00000000",
+        "68832.58000000"
+      ],
+      "derived_OHLC": [
+        "70330.38000000",
+        "71453.53000000",
+        "65118.00000000",
+        "68832.58000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-02-16T00:00:00+00:00",
+      "close_utc_inclusive": "2026-02-22T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "68832.59000000",
+        "70126.67000000",
+        "65631.83000000",
+        "67643.40000000"
+      ],
+      "derived_OHLC": [
+        "68832.59000000",
+        "70126.67000000",
+        "65631.83000000",
+        "67643.40000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-02-23T00:00:00+00:00",
+      "close_utc_inclusive": "2026-03-01T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "67643.39000000",
+        "69988.83000000",
+        "62510.28000000",
+        "65776.47000000"
+      ],
+      "derived_OHLC": [
+        "67643.39000000",
+        "69988.83000000",
+        "62510.28000000",
+        "65776.47000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-03-02T00:00:00+00:00",
+      "close_utc_inclusive": "2026-03-08T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "65776.48000000",
+        "74050.00000000",
+        "65259.21000000",
+        "65971.20000000"
+      ],
+      "derived_OHLC": [
+        "65776.48000000",
+        "74050.00000000",
+        "65259.21000000",
+        "65971.20000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-03-09T00:00:00+00:00",
+      "close_utc_inclusive": "2026-03-15T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "65971.20000000",
+        "73913.74000000",
+        "65821.97000000",
+        "72815.24000000"
+      ],
+      "derived_OHLC": [
+        "65971.20000000",
+        "73913.74000000",
+        "65821.97000000",
+        "72815.24000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-03-16T00:00:00+00:00",
+      "close_utc_inclusive": "2026-03-22T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "72815.25000000",
+        "76000.00000000",
+        "67360.66000000",
+        "67859.00000000"
+      ],
+      "derived_OHLC": [
+        "72815.25000000",
+        "76000.00000000",
+        "67360.66000000",
+        "67859.00000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-03-23T00:00:00+00:00",
+      "close_utc_inclusive": "2026-03-29T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "67859.00000000",
+        "72026.09000000",
+        "65000.00000000",
+        "66010.93000000"
+      ],
+      "derived_OHLC": [
+        "67859.00000000",
+        "72026.09000000",
+        "65000.00000000",
+        "66010.93000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-03-30T00:00:00+00:00",
+      "close_utc_inclusive": "2026-04-05T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "66010.93000000",
+        "69310.00000000",
+        "65712.12000000",
+        "69034.18000000"
+      ],
+      "derived_OHLC": [
+        "66010.93000000",
+        "69310.00000000",
+        "65712.12000000",
+        "69034.18000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-04-06T00:00:00+00:00",
+      "close_utc_inclusive": "2026-04-12T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "69034.18000000",
+        "73790.00000000",
+        "67732.01000000",
+        "70740.98000000"
+      ],
+      "derived_OHLC": [
+        "69034.18000000",
+        "73790.00000000",
+        "67732.01000000",
+        "70740.98000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-04-13T00:00:00+00:00",
+      "close_utc_inclusive": "2026-04-19T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "70741.56000000",
+        "78333.00000000",
+        "70566.99000000",
+        "73801.79000000"
+      ],
+      "derived_OHLC": [
+        "70741.56000000",
+        "78333.00000000",
+        "70566.99000000",
+        "73801.79000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-04-20T00:00:00+00:00",
+      "close_utc_inclusive": "2026-04-26T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "73801.80000000",
+        "79472.82000000",
+        "73724.31000000",
+        "78657.55000000"
+      ],
+      "derived_OHLC": [
+        "73801.80000000",
+        "79472.82000000",
+        "73724.31000000",
+        "78657.55000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-04-27T00:00:00+00:00",
+      "close_utc_inclusive": "2026-05-03T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "78657.55000000",
+        "79485.66000000",
+        "74937.52000000",
+        "78568.57000000"
+      ],
+      "derived_OHLC": [
+        "78657.55000000",
+        "79485.66000000",
+        "74937.52000000",
+        "78568.57000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-05-04T00:00:00+00:00",
+      "close_utc_inclusive": "2026-05-10T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "78568.58000000",
+        "82850.00000000",
+        "78202.00000000",
+        "82210.07000000"
+      ],
+      "derived_OHLC": [
+        "78568.58000000",
+        "82850.00000000",
+        "78202.00000000",
+        "82210.07000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-05-11T00:00:00+00:00",
+      "close_utc_inclusive": "2026-05-17T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "82210.07000000",
+        "82380.00000000",
+        "76735.16000000",
+        "77457.67000000"
+      ],
+      "derived_OHLC": [
+        "82210.07000000",
+        "82380.00000000",
+        "76735.16000000",
+        "77457.67000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-05-18T00:00:00+00:00",
+      "close_utc_inclusive": "2026-05-24T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "77457.67000000",
+        "78200.00000000",
+        "74289.60000000",
+        "77064.96000000"
+      ],
+      "derived_OHLC": [
+        "77457.67000000",
+        "78200.00000000",
+        "74289.60000000",
+        "77064.96000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-05-25T00:00:00+00:00",
+      "close_utc_inclusive": "2026-05-31T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "77064.96000000",
+        "78080.00000000",
+        "72512.49000000",
+        "73674.39000000"
+      ],
+      "derived_OHLC": [
+        "77064.96000000",
+        "78080.00000000",
+        "72512.49000000",
+        "73674.39000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-06-01T00:00:00+00:00",
+      "close_utc_inclusive": "2026-06-07T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "73674.39000000",
+        "74092.00000000",
+        "59130.91000000",
+        "63332.01000000"
+      ],
+      "derived_OHLC": [
+        "73674.39000000",
+        "74092.00000000",
+        "59130.91000000",
+        "63332.01000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-06-08T00:00:00+00:00",
+      "close_utc_inclusive": "2026-06-14T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "63332.01000000",
+        "65800.00000000",
+        "60755.00000000",
+        "65746.45000000"
+      ],
+      "derived_OHLC": [
+        "63332.01000000",
+        "65800.00000000",
+        "60755.00000000",
+        "65746.45000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-06-15T00:00:00+00:00",
+      "close_utc_inclusive": "2026-06-21T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "65746.45000000",
+        "67292.15000000",
+        "62272.07000000",
+        "63311.99000000"
+      ],
+      "derived_OHLC": [
+        "65746.45000000",
+        "67292.15000000",
+        "62272.07000000",
+        "63311.99000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-06-22T00:00:00+00:00",
+      "close_utc_inclusive": "2026-06-28T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "63312.00000000",
+        "65622.83000000",
+        "58115.01000000",
+        "59577.01000000"
+      ],
+      "derived_OHLC": [
+        "63312.00000000",
+        "65622.83000000",
+        "58115.01000000",
+        "59577.01000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-06-29T00:00:00+00:00",
+      "close_utc_inclusive": "2026-07-05T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "59577.01000000",
+        "63999.00000000",
+        "57800.19000000",
+        "63650.00000000"
+      ],
+      "derived_OHLC": [
+        "59577.01000000",
+        "63999.00000000",
+        "57800.19000000",
+        "63650.00000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-07-06T00:00:00+00:00",
+      "close_utc_inclusive": "2026-07-12T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "63650.01000000",
+        "64700.00000000",
+        "61306.84000000",
+        "63780.00000000"
+      ],
+      "derived_OHLC": [
+        "63650.01000000",
+        "64700.00000000",
+        "61306.84000000",
+        "63780.00000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-07-13T00:00:00+00:00",
+      "close_utc_inclusive": "2026-07-19T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "63780.00000000",
+        "65600.00000000",
+        "61824.97000000",
+        "64722.54000000"
+      ],
+      "derived_OHLC": [
+        "63780.00000000",
+        "65600.00000000",
+        "61824.97000000",
+        "64722.54000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-07-20T00:00:00+00:00",
+      "close_utc_inclusive": "2026-07-26T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "64722.55000000",
+        "66956.15000000",
+        "63100.00000000",
+        "65399.99000000"
+      ],
+      "derived_OHLC": [
+        "64722.55000000",
+        "66956.15000000",
+        "63100.00000000",
+        "65399.99000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-07-27T00:00:00+00:00",
+      "close_utc_inclusive": "2026-08-02T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "65400.00000000",
+        "65744.60000000",
+        "62275.00000000",
+        "63570.00000000"
+      ],
+      "derived_OHLC": [
+        "65400.00000000",
+        "65744.60000000",
+        "62275.00000000",
+        "63570.00000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-08-03T00:00:00+00:00",
+      "close_utc_inclusive": "2026-08-09T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "63570.01000000",
+        "65474.46000000",
+        "62300.00000000",
+        "64901.59000000"
+      ],
+      "derived_OHLC": [
+        "63570.01000000",
+        "65474.46000000",
+        "62300.00000000",
+        "64901.59000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-08-10T00:00:00+00:00",
+      "close_utc_inclusive": "2026-08-16T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "64901.59000000",
+        "65391.14000000",
+        "62535.24000000",
+        "62900.00000000"
+      ],
+      "derived_OHLC": [
+        "64901.59000000",
+        "65391.14000000",
+        "62535.24000000",
+        "62900.00000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-08-17T00:00:00+00:00",
+      "close_utc_inclusive": "2026-08-23T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "62900.00000000",
+        "79500.00000000",
+        "62751.10000000",
+        "77734.00000000"
+      ],
+      "derived_OHLC": [
+        "62900.00000000",
+        "79500.00000000",
+        "62751.10000000",
+        "77734.00000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-08-24T00:00:00+00:00",
+      "close_utc_inclusive": "2026-08-30T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "77734.00000000",
+        "81478.87000000",
+        "76670.01000000",
+        "77682.00000000"
+      ],
+      "derived_OHLC": [
+        "77734.00000000",
+        "81478.87000000",
+        "76670.01000000",
+        "77682.00000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-08-31T00:00:00+00:00",
+      "close_utc_inclusive": "2026-09-06T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "77682.00000000",
+        "82300.00000000",
+        "76264.00000000",
+        "80341.83000000"
+      ],
+      "derived_OHLC": [
+        "77682.00000000",
+        "82300.00000000",
+        "76264.00000000",
+        "80341.83000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-09-07T00:00:00+00:00",
+      "close_utc_inclusive": "2026-09-13T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "80341.83000000",
+        "80443.99000000",
+        "76046.58000000",
+        "76842.01000000"
+      ],
+      "derived_OHLC": [
+        "80341.83000000",
+        "80443.99000000",
+        "76046.58000000",
+        "76842.01000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-09-14T00:00:00+00:00",
+      "close_utc_inclusive": "2026-09-20T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "76842.01000000",
+        "81951.00000000",
+        "74967.97000000",
+        "81178.00000000"
+      ],
+      "derived_OHLC": [
+        "76842.01000000",
+        "81951.00000000",
+        "74967.97000000",
+        "81178.00000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-09-21T00:00:00+00:00",
+      "close_utc_inclusive": "2026-09-27T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "81178.01000000",
+        "87395.67000000",
+        "80850.22000000",
+        "84472.00000000"
+      ],
+      "derived_OHLC": [
+        "81178.01000000",
+        "87395.67000000",
+        "80850.22000000",
+        "84472.00000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-09-28T00:00:00+00:00",
+      "close_utc_inclusive": "2026-10-04T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "84472.01000000",
+        "87220.00000000",
+        "82563.00000000",
+        "86530.00000000"
+      ],
+      "derived_OHLC": [
+        "84472.01000000",
+        "87220.00000000",
+        "82563.00000000",
+        "86530.00000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-10-05T00:00:00+00:00",
+      "close_utc_inclusive": "2026-10-11T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "86530.00000000",
+        "86999.11000000",
+        "80393.56000000",
+        "83773.12000000"
+      ],
+      "derived_OHLC": [
+        "86530.00000000",
+        "86999.11000000",
+        "80393.56000000",
+        "83773.12000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-10-12T00:00:00+00:00",
+      "close_utc_inclusive": "2026-10-18T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "83773.12000000",
+        "84352.00000000",
+        "79800.00000000",
+        "82116.00000000"
+      ],
+      "derived_OHLC": [
+        "83773.12000000",
+        "84352.00000000",
+        "79800.00000000",
+        "82116.00000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-10-19T00:00:00+00:00",
+      "close_utc_inclusive": "2026-10-25T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "82116.00000000",
+        "84898.00000000",
+        "79220.74000000",
+        "80154.09000000"
+      ],
+      "derived_OHLC": [
+        "82116.00000000",
+        "84898.00000000",
+        "79220.74000000",
+        "80154.09000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-10-26T00:00:00+00:00",
+      "close_utc_inclusive": "2026-11-01T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "80154.09000000",
+        "81971.00000000",
+        "76325.98000000",
+        "78354.00000000"
+      ],
+      "derived_OHLC": [
+        "80154.09000000",
+        "81971.00000000",
+        "76325.98000000",
+        "78354.00000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-11-02T00:00:00+00:00",
+      "close_utc_inclusive": "2026-11-08T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "78354.01000000",
+        "81196.01000000",
+        "73510.00000000",
+        "74851.44000000"
+      ],
+      "derived_OHLC": [
+        "78354.01000000",
+        "81196.01000000",
+        "73510.00000000",
+        "74851.44000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-11-09T00:00:00+00:00",
+      "close_utc_inclusive": "2026-11-15T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "74851.44000000",
+        "75599.22000000",
+        "62006.00000000",
+        "65351.05000000"
+      ],
+      "derived_OHLC": [
+        "74851.44000000",
+        "75599.22000000",
+        "62006.00000000",
+        "65351.05000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-11-16T00:00:00+00:00",
+      "close_utc_inclusive": "2026-11-22T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "65351.05000000",
+        "65696.16000000",
+        "55130.00000000",
+        "61271.08000000"
+      ],
+      "derived_OHLC": [
+        "65351.05000000",
+        "65696.16000000",
+        "55130.00000000",
+        "61271.08000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-11-23T00:00:00+00:00",
+      "close_utc_inclusive": "2026-11-29T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "61271.09000000",
+        "64603.12000000",
+        "57300.38000000",
+        "60013.02000000"
+      ],
+      "derived_OHLC": [
+        "61271.09000000",
+        "64603.12000000",
+        "57300.38000000",
+        "60013.02000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-11-30T00:00:00+00:00",
+      "close_utc_inclusive": "2026-12-06T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "60013.02000000",
+        "61500.00000000",
+        "40832.87000000",
+        "46428.74000000"
+      ],
+      "derived_OHLC": [
+        "60013.02000000",
+        "61500.00000000",
+        "40832.87000000",
+        "46428.74000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-12-07T00:00:00+00:00",
+      "close_utc_inclusive": "2026-12-13T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "46428.48000000",
+        "51100.24000000",
+        "45649.23000000",
+        "47601.21000000"
+      ],
+      "derived_OHLC": [
+        "46428.48000000",
+        "51100.24000000",
+        "45649.23000000",
+        "47601.21000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-12-14T00:00:00+00:00",
+      "close_utc_inclusive": "2026-12-20T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "47601.21000000",
+        "48031.87000000",
+        "42507.00000000",
+        "46442.97000000"
+      ],
+      "derived_OHLC": [
+        "47601.21000000",
+        "48031.87000000",
+        "42507.00000000",
+        "46442.97000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-12-21T00:00:00+00:00",
+      "close_utc_inclusive": "2026-12-27T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 7,
+      "missing_child_rows": 0,
+      "complete_timestamp_grid": true,
+      "native_OHLC": [
+        "46442.96000000",
+        "50704.68000000",
+        "44468.00000000",
+        "49282.20000000"
+      ],
+      "derived_OHLC": [
+        "46442.96000000",
+        "50704.68000000",
+        "44468.00000000",
+        "49282.20000000"
+      ],
+      "OHLC_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "open_utc": "2026-12-28T00:00:00+00:00",
+      "close_utc_inclusive": "2027-01-03T23:59:59.999000+00:00",
+      "expected_child_rows": 7,
+      "observed_child_rows": 4,
+      "missing_child_rows": 3,
+      "complete_timestamp_grid": false,
+      "native_OHLC": [
+        "49282.20000000",
+        "51691.63000000",
+        "47676.34000000",
+        "49181.43000000"
+      ],
+      "derived_OHLC": [
+        "49282.20000000",
+        "51691.63000000",
+        "47676.34000000",
+        "49382.95000000"
+      ],
+      "OHLC_matches": null,
+      "status": "INCOMPLETE_OR_MISMATCH"
+    }
+  ],
+  "day_vs_hours": {
+    "open_utc": "2026-12-05T00:00:00+00:00",
+    "close_utc_inclusive": "2026-12-05T23:59:59.999000+00:00",
+    "expected_child_rows": 24,
+    "observed_child_rows": 24,
+    "missing_child_rows": 0,
+    "complete_timestamp_grid": true,
+    "native_OHLC": [
+      "45500.00000000",
+      "45937.50000000",
+      "40832.87000000",
+      "43078.71000000"
+    ],
+    "derived_OHLC": [
+      "45500.00000000",
+      "45937.50000000",
+      "40832.87000000",
+      "43078.71000000"
+    ],
+    "OHLC_matches": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "status": "PASS"
+  },
+  "hour_vs_minutes": {
+    "open_utc": "2026-12-05T13:00:00+00:00",
+    "close_utc_inclusive": "2026-12-05T13:59:59.999000+00:00",
+    "expected_child_rows": 60,
+    "observed_child_rows": 60,
+    "missing_child_rows": 0,
+    "complete_timestamp_grid": true,
+    "native_OHLC": [
+      "41328.11000000",
+      "42665.97000000",
+      "40832.87000000",
+      "42256.06000000"
+    ],
+    "derived_OHLC": [
+      "41328.11000000",
+      "42665.97000000",
+      "40832.87000000",
+      "42256.06000000"
+    ],
+    "OHLC_matches": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "status": "PASS"
+  },
+  "aggregate_trade_sample": {
+    "rows": 1000,
+    "first_ms_utc": "2026-12-05T13:09:00.010000+00:00",
+    "last_ms_utc": "2026-12-05T13:09:02.542000+00:00",
+    "first_aggregate_id": 4152051468,
+    "last_aggregate_id": 4152052467,
+    "distinct_aggregate_ids": 1000,
+    "full_minute_coverage": "NOT ESTABLISHED; API returned 1,000 rows within the first seconds of the selected minute. No unseen micro event inferred."
+  }
+}

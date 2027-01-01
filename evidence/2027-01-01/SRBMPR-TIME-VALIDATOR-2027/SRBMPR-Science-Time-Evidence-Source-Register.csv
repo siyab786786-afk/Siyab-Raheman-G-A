@@ -1,0 +1,22 @@
+episode,country,window,metric,value,unit,source_url
+001,Australia,2025-26,waiting list additions,964000,rounded list episodes,https://www.aihw.gov.au/hospitals/topics/elective-surgery/waiting-list-activity
+001,Australia,2025-26,waiting list removals,987000,rounded list episodes,https://www.aihw.gov.au/hospitals/topics/elective-surgery/waiting-list-activity
+001,Australia,2025-26,admissions from waiting list,813000,rounded admissions,https://www.aihw.gov.au/hospitals/topics/elective-surgery/waiting-list-activity
+001,Australia,2024-25,admissions from waiting list,791000,rounded admissions,https://www.aihw.gov.au/hospitals/topics/elective-surgery/waiting-list-activity
+001,Australia,2025-26,category 1 admissions,269000,rounded admissions,https://www.aihw.gov.au/hospitals/topics/elective-surgery/waiting-list-activity
+001,Australia,2025-26,category 2 admissions,314000,rounded admissions,https://www.aihw.gov.au/hospitals/topics/elective-surgery/waiting-list-activity
+001,Australia,2025-26,category 3 admissions,230000,rounded admissions,https://www.aihw.gov.au/hospitals/topics/elective-surgery/waiting-list-activity
+001,Australia,2025-26,median wait among admitted,44,days,https://www.aihw.gov.au/hospitals/topics/elective-surgery/waiting-times
+001,Australia,2025-26,90th percentile wait among admitted,322,days,https://www.aihw.gov.au/hospitals/topics/elective-surgery/waiting-times
+001,Australia,2025-26,waited more than 365 days,5.6,percent,https://www.aihw.gov.au/hospitals/topics/elective-surgery/waiting-times
+001,Australia,2025-26,other or unknown removal reasons including death,16700,rounded list episodes NOT deaths,https://www.aihw.gov.au/hospitals/topics/elective-surgery/waiting-list-activity
+002,England,October 2026,incomplete pathways,7400000,estimated pathways,https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf
+002,England,October 2026,distinct patients,6300000,estimated people,https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf
+002,England,October 2026,new pathways,1978267,pathways,https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf
+002,England,October 2026,completed admitted pathways,330206,pathways,https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf
+002,England,October 2026,completed nonadmitted pathways,1348307,pathways,https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf
+002,England,October 2026,waiting beyond 52 weeks,119966,pathways,https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf
+002,England,October 2026,nonreporting trusts,7,providers,https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf
+003,England,April 2025-March 2026,finished consultant episodes,22600000,rounded episodes,https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2025-26
+003,England,April 2025-March 2026,finished admission episodes,18500000,rounded episodes,https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2025-26
+003,England,April 2025-March 2026,usable adult critical care records,234806,records,https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2025-26
