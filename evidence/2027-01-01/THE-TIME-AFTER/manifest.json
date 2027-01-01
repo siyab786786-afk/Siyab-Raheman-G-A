@@ -1,0 +1,43 @@
+{
+  "stamp_utc": "2026-12-31T23:57:13.308540+00:00",
+  "stamp_id": "SRBMPR-TA-2027-20261231T235713Z",
+  "status": "Private local integrity record, not an external or blockchain attestation; not an immutable storage guarantee. The previously delivered Library PDF bytes were re-read and their visible text matched the generated PDFs; archived copies are untouched.",
+  "records": [
+    {
+      "label": "REPORT-01",
+      "name": "SRBMPR-2027-Global-Pharmaceutical-Review-Register.pdf",
+      "bytes": 39242,
+      "sha256": "d187b8cd976f0d4de68de5a57b3e6a68f5a5d01b54e6a78e0d834c1cf8c4a320",
+      "stamp_id": "SRBMPR-TA-2027-20261231T235713Z-REPORT-01",
+      "freeze_id": "FRZ-d187b8cd976f0d4d",
+      "lock_id": "LOCK-e68de5a57b3e6a68"
+    },
+    {
+      "label": "REPORT-02",
+      "name": "SRBMPR-2027-Medicine-Timeline-Evidence.pdf",
+      "bytes": 35182,
+      "sha256": "fec2eab4f94d72e411c5ca125dfb59960ea8f0636104ca8ecc4017f105edb090",
+      "stamp_id": "SRBMPR-TA-2027-20261231T235713Z-REPORT-02",
+      "freeze_id": "FRZ-fec2eab4f94d72e4",
+      "lock_id": "LOCK-11c5ca125dfb5996"
+    },
+    {
+      "label": "PORTRAIT",
+      "name": "Siyab-Raheman-portrait.jpg",
+      "bytes": 451715,
+      "sha256": "ea3ed7281c984cc92385f51566cba39560014e0626ce10910cef0da466cc8538",
+      "stamp_id": "SRBMPR-TA-2027-20261231T235713Z-PORTRAIT",
+      "freeze_id": "FRZ-ea3ed7281c984cc9",
+      "lock_id": "LOCK-2385f51566cba395"
+    },
+    {
+      "label": "CAPTION",
+      "name": "post-body.txt",
+      "bytes": 1816,
+      "sha256": "12e916a1fd19af12215f94faff016595aa60c09f1b00bf1d0a5fda061320b576",
+      "stamp_id": "SRBMPR-TA-2027-20261231T235713Z-CAPTION",
+      "freeze_id": "FRZ-12e916a1fd19af12",
+      "lock_id": "LOCK-215f94faff016595"
+    }
+  ]
+}

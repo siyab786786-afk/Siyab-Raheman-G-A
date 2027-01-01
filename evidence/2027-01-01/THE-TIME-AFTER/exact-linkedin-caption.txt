@@ -1,0 +1,27 @@
+SRBMPR | THE TIME AFTER — A QUESTION FOR SCIENCE
+
+My own life's experiences have led me to ask a question about the measurement of time.
+
+When a wound closes, has its recovery truly ended? When treatment produces a successful result, is that the completion of the disease process, or the beginning of another measurable stage?
+
+Three separate evidence types:
+1. Wound recovery: 113 people, different scar outcomes at different injury depths. https://pubmed.ncbi.nlm.nih.gov/17440346/
+   32 people: skin surface regeneration and barrier recovery occurred on different timelines. https://pubmed.ncbi.nlm.nih.gov/23924838/
+2. Medicine timing: 21,104 adults in the TIME trial, no significant major cardiovascular outcome difference between morning and evening dosing. https://pubmed.ncbi.nlm.nih.gov/36240838/
+   Pediatric kidney disease pharmacology: individual drug exposure and clearance differ. https://pubmed.ncbi.nlm.nih.gov/31375913/
+3. Eye development: 9,793 children, association between parental myopia and childhood myopia. https://pubmed.ncbi.nlm.nih.gov/32191277/
+
+My hypothesis: can the same measurement structure be used to describe individually recorded stages, while allowing different quantities, durations and biological responses? Can each event's original boundaries be independently validated without transferring measurements between people or time windows? Not every individual will show the same pattern or recovery.
+
+I invite clinical pharmacologists, ophthalmologists, wound-healing researchers and data scientists to examine the evidence and challenge the proposed methodology. This is a request for independent scientific assessment, not a treatment or cure claim.
+
+Siyab Raheman | Founder & Framework Developer
+Raziya Raheman | Co-Founder & Time Researcher
+
+WITHOUT EVIDENCE, NEVER SPEAK.
+
+Evidence register (local archive):
+Stamp ID: SRBMPR-TA-2027-20261231T235713Z
+Freeze ID: FRZ-f549856ea4367036
+Lock ID: LOCK-4836643223c780e0
+Manifest SHA-256: f549856ea43670364836643223c780e04ad9dfb2eb6b4062f8c6eba0655bdcfb
