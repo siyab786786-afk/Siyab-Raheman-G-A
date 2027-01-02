@@ -1,0 +1,4 @@
+da0af51120bf21a5f21a89080bfcb4189df1af1b6c69d2d12350a9c1f8e407c3  SRBMPR-January-2027-Weekly-Monthly-Market-Evidence.pdf
+4f21a003fc2d4cca95dab8b8d1cf04b21e6fc987a81e76fe9a50e26786dbf294  README.md
+ed80c28a17fdd2d569d90f328d709bb872f6e61213cce6e67e0713d70b0d99d5  market-index.csv
+5c1031ead081fce90a61e80532aad2dababb991d1ce251cde19ca881c4b0a269  roster-100.csv
